@@ -6,6 +6,9 @@
 <title>The third time: when a repeatable integration becomes a product | Farhan Siddique</title>
 <meta name="description" content="By the third time you build the same integration, you are looking at a product. What changes when an education integration becomes software as a service: tenancy, configuration, trust and support.">
 <meta name="author" content="Farhan Siddique">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#2c2f34">
 <link rel="canonical" href="https://farhansiddique.com/writing/the-third-time.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="The third time: when a repeatable integration becomes a product">
@@ -19,11 +22,11 @@
 @font-face{font-family:"Instrument Sans";font-weight:600;font-display:swap;src:url("../fonts/is-600.woff2") format("woff2")}
 @font-face{font-family:"Instrument Sans";font-weight:700;font-display:swap;src:url("../fonts/is-700.woff2") format("woff2")}
 @font-face{font-family:"Sofia Sans Condensed";font-weight:800;font-display:swap;src:url("../fonts/ssc-800.woff2") format("woff2")}
-:root{color-scheme:light;--bg:#fff;--ink:#111;--muted:#4d4d4d;--rule:#e1e1e1;--soft:#f4f3f1;--v:#ff4a1c;--vt:#c4300c;
+:root{color-scheme:light;--bg:#fff;--ink:#25272b;--onv:#25272b;--muted:#50535a;--rule:#e2e3e5;--soft:#f3f3f2;--v:#ff4a1c;--vt:#c4300c;
 --head:"Sofia Sans Condensed","Arial Narrow",system-ui,sans-serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 --g:max(5vw,16px,env(safe-area-inset-left,0px));--gr:max(5vw,16px,env(safe-area-inset-right,0px))}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#120d0b;--ink:#f3eee9;--muted:#c2b8b0;--rule:#2f2522;--soft:#1c1512;--vt:#ff7a55}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#120d0b;--ink:#f3eee9;--muted:#c2b8b0;--rule:#2f2522;--soft:#1c1512;--vt:#ff7a55}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1d1f22;--ink:#f2f0ed;--muted:#c4c6ca;--rule:#383b40;--soft:#26292d;--vt:#ff7a55}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1d1f22;--ink:#f2f0ed;--muted:#c4c6ca;--rule:#383b40;--soft:#26292d;--vt:#ff7a55}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.72 var(--body);overflow-x:clip}
@@ -32,7 +35,7 @@ a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
 .skip{position:absolute;left:-9999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px}.skip:focus{left:16px}
 .top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--rule);padding-left:var(--g);padding-right:var(--gr)}
 .bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
-.brand{font:800 24px/1 var(--head);text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink)}.brand svg{width:46px;height:38px;flex:none}.brand .st{display:flex;flex-direction:column;font:800 17px/.92 var(--head);text-transform:uppercase;letter-spacing:.035em}
 .bar nav{display:flex;gap:4px 20px;flex-wrap:wrap;font-size:15px;font-weight:600}
 .bar nav a{text-decoration:none;padding:10px 0}
 main{padding:clamp(40px,6vw,80px) var(--gr) 64px var(--g)}
@@ -48,10 +51,10 @@ h1{font:800 clamp(38px,5vw,56px)/1.05 var(--head);margin:0 0 18px}
 article h2{font:800 clamp(26px,3vw,32px)/1.1 var(--head);margin:44px 0 12px}
 article p{margin:0 0 1.05em}
 article ol,article ul{padding-left:1.3em;display:grid;gap:.5em;margin:0 0 1.05em}
-blockquote{margin:32px 0;background:var(--v);color:#111;padding:clamp(22px,3vw,32px);border-radius:4px;font:800 clamp(26px,3vw,34px)/1.1 var(--head)}
+blockquote{margin:32px 0;background:var(--v);color:var(--onv);padding:clamp(22px,3vw,32px);border-radius:4px;font:800 clamp(26px,3vw,34px)/1.1 var(--head)}
 .author{margin-top:48px;padding:22px;border:1.5px solid var(--ink);border-radius:16px;font-size:16px;display:grid;gap:10px}
 .author b{font:800 22px/1.1 var(--head)}
-.btn{display:inline-flex;align-items:center;justify-self:start;min-height:48px;padding:11px 22px;border-radius:999px;background:var(--v);color:#111;font-weight:600;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-self:start;min-height:48px;padding:11px 22px;border-radius:999px;background:var(--v);color:var(--onv);font-weight:600;text-decoration:none}
 .more{max-width:720px;margin:48px auto 0;font-size:16px}
 .more h2{font:800 26px/1.1 var(--head);margin:0 0 10px}
 .more ul{padding-left:1.2em;display:grid;gap:6px}
@@ -61,7 +64,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;justify-co
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="bar"><a class="brand" href="../index.html">Farhan Siddique</a><nav aria-label="Main"><a href="../gaps.html">The gaps</a><a href="../check.html">Readiness check</a><a href="../services.html">Services</a><a href="../writing.html">Writing</a><a href="https://uk.linkedin.com/in/farhansiddique-" rel="noopener">LinkedIn</a></nav></div></header>
+<header class="top"><div class="bar"><a class="brand" href="../index.html" aria-label="Farhan Siddique, home"><svg viewBox="0 0 48 40" aria-hidden="true" focusable="false"><path fill="#ff4a1c" d="M8 0H35L47 20L35 40H8A8 8 0 0 1 0 32V8A8 8 0 0 1 8 0Z"/><path fill="#25272b" d="M6.39 29.75Q6.06 29.75 6.06 29.39V10.61Q6.06 10.25 6.39 10.25H16.21Q16.54 10.25 16.54 10.61V13.35Q16.54 13.7 16.21 13.7H9.96V18.53H15.35Q15.65 18.53 15.65 18.91V21.53Q15.65 21.89 15.35 21.89H9.96V29.39Q9.96 29.75 9.63 29.75ZM23.81 29.99Q20.53 29.99 19.13 28.44Q17.73 26.89 17.97 24.09Q18 23.68 18.33 23.68H21.48Q21.81 23.68 21.78 24.09Q21.72 25.31 22.26 25.98Q22.79 26.65 23.92 26.65Q25.03 26.65 25.55 26.18Q26.07 25.7 26.07 24.72Q26.07 24.18 25.92 23.75Q25.77 23.32 25.43 22.98Q25.09 22.63 24.49 22.31L21.3 20.37Q19.55 19.33 18.8 18.09Q18.06 16.86 18.09 15.01Q18.12 12.6 19.53 11.31Q20.95 10.01 23.75 10.01Q26.84 10.01 28.36 11.49Q29.88 12.96 29.64 15.7Q29.58 16.2 29.28 16.2H26.1Q25.74 16.2 25.8 15.7Q25.89 14.69 25.4 14.02Q24.91 13.35 23.87 13.35Q22.94 13.35 22.47 13.76Q21.99 14.18 21.96 15.04Q21.96 15.88 22.36 16.41Q22.76 16.95 23.6 17.42L26.75 19.3Q27.94 20.01 28.64 20.77Q29.34 21.53 29.66 22.47Q29.97 23.41 29.94 24.72Q29.94 27.28 28.48 28.63Q27.02 29.99 23.81 29.99Z"/></svg><span class="st" aria-hidden="true"><span>Farhan</span><span>Siddique</span></span></a><nav aria-label="Main"><a href="../gaps.html">The gaps</a><a href="../check.html">Readiness check</a><a href="../services.html">Services</a><a href="../writing.html">Writing</a><a href="https://uk.linkedin.com/in/farhansiddique-" rel="noopener">LinkedIn</a></nav></div></header>
 <main id="main">
 <article>
 <p class="kicker">Perspective</p>
