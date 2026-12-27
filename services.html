@@ -17,7 +17,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#2c2f34">
-<link rel="stylesheet" href="site.css?v=3">
+<link rel="stylesheet" href="site.css?v=4">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://farhansiddique.com/#person","name":"Farhan Siddique","url":"https://farhansiddique.com/","makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Security and standards check","description":"A review against the six DfE core digital standards and the RPA cyber conditions, with a dated, costed plan.","areaServed":"GB"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Get more from your licences","description":"A review of Microsoft 365 or Google Workspace for Education licences, switching on included tools such as device management, automation and AI chat.","areaServed":"GB"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Admin automation and reports","description":"Moving consents, follow-ups and approvals to digital flows, and building live reports from a school's own data.","areaServed":"GB"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI policy and safe use","description":"An AI policy, approved tools set up with the right data settings, and staff training.","areaServed":"GB"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Trust integration","description":"Bringing new schools onto a trust's Microsoft 365 or Google Workspace platform.","areaServed":"GB"}}]}</script>
 </head>
 <body>
@@ -32,37 +32,102 @@
 </header>
 <main id="main">
 <style>
-.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.offer{border:1.5px solid var(--ink);border-radius:20px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:12px;transition:transform .2s,box-shadow .2s}
-.offer:hover{transform:translateY(-3px);box-shadow:0 12px 0 -6px var(--v)}
-.offer:target{background:var(--v);border-color:var(--v);color:var(--onv)}.offer:target .tag,.offer:target ul{color:var(--onv)}
-.offer p.out{font-size:18px}
-.offer ul{padding-left:1.1em;display:grid;gap:6px;color:var(--muted)}
-.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}.tools span{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--soft)}
-.svc .offer:last-child{grid-column:1 / -1}
-@media (max-width:860px){.svc{grid-template-columns:minmax(0,1fr)}}
+.picker{display:grid;gap:12px;margin-top:10px}
+.picker>b{font:600 12px/1.3 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.picker .row{display:flex;flex-wrap:wrap;gap:8px}
+.picker a{text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.picker a::after{content:"\2193";color:var(--vt);font-weight:700}
+.picker a:hover{border-color:var(--ink);background:var(--soft)}
+.svc{display:grid;gap:14px}
+.offer{display:grid;grid-template-columns:minmax(0,4.4fr) minmax(0,4fr) minmax(0,3.4fr);gap:clamp(18px,3vw,44px);padding:clamp(22px,3vw,36px);border:1px solid var(--rule);border-radius:22px;background:var(--bg);scroll-margin-top:96px;transition:border-color .2s,box-shadow .2s}
+.offer:hover{border-color:var(--ink)}
+.offer:target{border-color:var(--v);box-shadow:0 0 0 4px color-mix(in srgb,var(--v) 22%,transparent)}
+.o-main{display:flex;flex-direction:column;gap:12px}
+.o-main .idx{font:600 12px/1 var(--mono);letter-spacing:.07em;color:var(--vt)}
+.o-main h2{font-size:clamp(28px,2.6vw,36px)}
+.o-main .promise{font-size:17px;color:var(--muted)}
+.o-main .for{font-size:14px;padding-top:4px}.o-main .for b{font:600 11px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase;display:block;margin-bottom:6px;color:var(--muted)}
+.o-get h3,.o-facts dt{font:600 11px/1.3 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.o-get ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.o-get li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;font-size:16px;line-height:1.4}
+.o-get li::before{content:"";width:20px;height:20px;border-radius:50%;margin-top:1px;background:var(--v) url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 20 20%27%3E%3Cpath d=%27M6 10.3l2.6 2.6L14 7.4%27 fill=%27none%27 stroke=%27%2325272b%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/20px no-repeat}
+.o-facts{display:flex;flex-direction:column;gap:16px;border-left:1px solid var(--rule);padding-left:clamp(18px,2.4vw,32px)}
+.o-facts dl{margin:0;display:grid;gap:14px}
+.o-facts dt{margin-bottom:4px}.o-facts dd{margin:0;font-size:15px}
+.o-facts .tools{display:flex;flex-wrap:wrap;gap:6px}.o-facts .tools span{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--soft)}
+.o-facts .btn{margin-top:auto;align-self:flex-start}
+.unsure{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;margin-top:14px;padding:22px clamp(22px,3vw,36px);border-radius:22px;background:var(--soft)}
+.unsure p{font:800 clamp(22px,2.2vw,28px)/1.1 var(--head)}
+@media (max-width:1080px){.offer{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.o-main{grid-column:1/-1}}
+@media (max-width:700px){.offer{grid-template-columns:minmax(0,1fr)}.o-facts{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:18px}}
 </style>
 <section class="pagehead" aria-labelledby="h1">
   <div class="wrap">
     <p class="tag">Services</p>
     <h1 id="h1">Five ways I help</h1>
     <p class="lead">Each one starts with a fixed scope and a clear result, and uses the tools you already pay for before suggesting anything new.</p>
+    <nav class="picker" aria-label="Start from your problem"><b>Start from your problem</b><div class="row"><a class="chip" href="#security-standards">We're worried about a cyber attack</a><a class="chip" href="#licences">We pay for tools nobody uses</a><a class="chip" href="#automation">The office is drowning in admin</a><a class="chip" href="#ai-policy">Staff are already using AI</a><a class="chip" href="#trusts">We're adding schools to our trust</a></div></nav>
   </div>
 </section>
-<section class="band" style="padding-top:0" aria-label="Offers">
-  <div class="wrap svc">
-    <article class="offer" id="security-standards"><p class="tag">For schools, trusts and colleges</p><h2 style="font-size:clamp(26px,2.6vw,32px)">Security and standards check</h2><p class="out">Know where you stand on the six DfE standards and the RPA cyber conditions, starting with the two due now.</p><ul><li>Gap report against each standard</li><li>A dated, costed plan to 2030</li><li>One-page summary for governors</li></ul><div class="tools"><span>Cyber security</span><span>Filtering and monitoring</span><span>Networks</span><span>Backups</span></div></article>
-    <article class="offer" id="licences"><p class="tag">For anyone on Microsoft 365 or Google Workspace</p><h2 style="font-size:clamp(26px,2.6vw,32px)">Get more from your licences</h2><p class="out">Find what you already pay for but have not switched on, and put it to work safely.</p><ul><li>A licence and usage review</li><li>Device management, forms, automation and AI switched on properly</li><li>Short staff guides, so it gets used</li></ul><div class="tools"><span>Microsoft 365 A1, A3, A5</span><span>Google Workspace for Education</span><span>Intune</span><span>Google Admin</span></div></article>
-    <article class="offer" id="automation"><p class="tag">For school offices, central teams and nurseries</p><h2 style="font-size:clamp(26px,2.6vw,32px)">Admin automation and reports</h2><p class="out">Take the chasing, copying and re-keying out of everyday processes, and give leaders live reports from their own data.</p><ul><li>A map of your five biggest time sinks</li><li>Flows for consents, absence, onboarding and approvals</li><li>Live reports instead of hand-built spreadsheets</li></ul><div class="tools"><span>Power Automate</span><span>Power BI</span><span>Apps Script</span><span>Looker Studio</span></div></article>
-    <article class="offer" id="ai-policy"><p class="tag">For leaders, governors and IT teams</p><h2 style="font-size:clamp(26px,2.6vw,32px)">AI policy and safe use</h2><p class="out">Use AI where it saves time, keep personal data out of the wrong tools, and keep people in charge of decisions.</p><ul><li>A short AI policy staff can follow</li><li>Copilot Chat or Gemini set up with the right data settings</li><li>Practical training for staff</li></ul><div class="tools"><span>Microsoft Copilot</span><span>Gemini for Education</span><span>Data protection</span></div></article>
-    <article class="offer" id="trusts"><p class="tag">For multi-academy trusts and college groups</p><h2 style="font-size:clamp(26px,2.6vw,32px)">Trust integration</h2><p class="out">Bring each new school onto one platform without losing data, or a week of teaching.</p><ul><li>Identity and migration plan</li><li>Tenant and domain consolidation</li><li>Device and licence clean-up</li></ul><div class="tools"><span>Entra ID</span><span>Google Admin</span><span>Intune</span><span>Migration</span></div></article>
+<section class="band" style="padding-top:0" aria-label="Services">
+  <div class="wrap">
+    <div class="svc">
+    <article class="offer" id="security-standards" aria-labelledby="security-standards-h">
+      <div class="o-main"><span class="idx">01 / 05</span><h2 id="security-standards-h">Security and standards check</h2><p class="promise">Know where you stand on the six DfE standards and the RPA cyber conditions, starting with the two due now.</p><p class="for"><b>Best for</b>Schools, trusts and colleges</p></div>
+      <div class="o-get"><h3>What you get</h3><ul><li>A gap report against each standard</li><li>A dated, costed plan to 2030</li><li>A one-page summary for governors</li></ul></div>
+      <div class="o-facts"><dl><div><dt>What I need from you</dt><dd>An hour with whoever looks after your IT, and access to your admin consoles</dd></div><div><dt>Price</dt><dd>Fixed, and agreed before any work starts</dd></div><div><dt>Works with</dt><dd class="tools"><span>Cyber security</span><span>Filtering and monitoring</span><span>Networks</span><span>Backups</span></dd></div></dl><a class="btn" href="https://uk.linkedin.com/in/farhansiddique-" rel="noopener">Ask about this &rarr;</a></div>
+    </article>
+    <article class="offer" id="licences" aria-labelledby="licences-h">
+      <div class="o-main"><span class="idx">02 / 05</span><h2 id="licences-h">Get more from your licences</h2><p class="promise">Find what you already pay for but have not switched on, and put it to work safely.</p><p class="for"><b>Best for</b>Anyone on Microsoft 365 or Google Workspace</p></div>
+      <div class="o-get"><h3>What you get</h3><ul><li>A licence and usage review</li><li>Device management, forms, automation and AI switched on properly</li><li>Short staff guides, so it gets used</li></ul></div>
+      <div class="o-facts"><dl><div><dt>What I need from you</dt><dd>Your licence details, and an admin who can approve changes</dd></div><div><dt>Price</dt><dd>Fixed, and agreed before any work starts</dd></div><div><dt>Works with</dt><dd class="tools"><span>Microsoft 365 A1, A3, A5</span><span>Google Workspace for Education</span><span>Intune</span><span>Google Admin</span></dd></div></dl><a class="btn" href="https://uk.linkedin.com/in/farhansiddique-" rel="noopener">Ask about this &rarr;</a></div>
+    </article>
+    <article class="offer" id="automation" aria-labelledby="automation-h">
+      <div class="o-main"><span class="idx">03 / 05</span><h2 id="automation-h">Admin automation and reports</h2><p class="promise">Take the chasing, copying and re-keying out of everyday processes, and give leaders live reports from their own data.</p><p class="for"><b>Best for</b>School offices, central teams and nurseries</p></div>
+      <div class="o-get"><h3>What you get</h3><ul><li>A map of your five biggest time sinks</li><li>Flows for consents, absence, onboarding and approvals</li><li>Live reports instead of hand-built spreadsheets</li></ul></div>
+      <div class="o-facts"><dl><div><dt>What I need from you</dt><dd>Time with the people who do the task today</dd></div><div><dt>Price</dt><dd>Fixed, and agreed before any work starts</dd></div><div><dt>Works with</dt><dd class="tools"><span>Power Automate</span><span>Power BI</span><span>Apps Script</span><span>Looker Studio</span></dd></div></dl><a class="btn" href="https://uk.linkedin.com/in/farhansiddique-" rel="noopener">Ask about this &rarr;</a></div>
+    </article>
+    <article class="offer" id="ai-policy" aria-labelledby="ai-policy-h">
+      <div class="o-main"><span class="idx">04 / 05</span><h2 id="ai-policy-h">AI policy and safe use</h2><p class="promise">Use AI where it saves time, keep personal data out of the wrong tools, and keep people in charge of decisions.</p><p class="for"><b>Best for</b>Leaders, governors and IT teams</p></div>
+      <div class="o-get"><h3>What you get</h3><ul><li>A short AI policy staff can follow</li><li>Copilot Chat or Gemini set up with the right data settings</li><li>Practical training for staff</li></ul></div>
+      <div class="o-facts"><dl><div><dt>What I need from you</dt><dd>A leader to own the policy, and your data protection lead</dd></div><div><dt>Price</dt><dd>Fixed, and agreed before any work starts</dd></div><div><dt>Works with</dt><dd class="tools"><span>Microsoft Copilot</span><span>Gemini for Education</span><span>Data protection</span></dd></div></dl><a class="btn" href="https://uk.linkedin.com/in/farhansiddique-" rel="noopener">Ask about this &rarr;</a></div>
+    </article>
+    <article class="offer" id="trusts" aria-labelledby="trusts-h">
+      <div class="o-main"><span class="idx">05 / 05</span><h2 id="trusts-h">Trust integration</h2><p class="promise">Bring each new school onto one platform without losing data, or a week of teaching.</p><p class="for"><b>Best for</b>Multi-academy trusts and college groups</p></div>
+      <div class="o-get"><h3>What you get</h3><ul><li>An identity and migration plan</li><li>Tenant and domain consolidation</li><li>Device and licence clean-up</li></ul></div>
+      <div class="o-facts"><dl><div><dt>What I need from you</dt><dd>Contacts at the joining school and in your central IT team</dd></div><div><dt>Price</dt><dd>Fixed, and agreed before any work starts</dd></div><div><dt>Works with</dt><dd class="tools"><span>Entra ID</span><span>Google Admin</span><span>Intune</span><span>Migration</span></dd></div></dl><a class="btn" href="https://uk.linkedin.com/in/farhansiddique-" rel="noopener">Ask about this &rarr;</a></div>
+    </article>
+    </div>
+    <div class="unsure"><p>Not sure which one you need?</p><div class="ctas"><a class="btn ink" href="check.html">Take the 2-minute check</a><a class="btn" href="gaps.html">See the nine gaps</a></div></div>
+  </div>
+</section>
+
+<style>
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative;padding-top:30px}
+.steps::before{content:"";position:absolute;left:28px;right:28px;top:9px;border-top:2px dashed var(--rule)}
+.steps li{position:relative;padding:26px;border-radius:20px;background:var(--soft);display:grid;gap:8px;align-content:start}
+.steps li::before{content:"";position:absolute;top:-26px;left:24px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--v)}
+.steps .n{font:600 12px/1 var(--mono);letter-spacing:.07em;color:var(--vt)}
+.steps b{font:800 clamp(30px,3vw,40px)/1 var(--head)}
+.steps p{color:var(--muted)}
+.steps em{font-style:normal;font-size:14px;font-weight:600;color:var(--ink);border-top:1px solid var(--rule);padding-top:10px;margin-top:4px}
+@media (max-width:860px){.steps{grid-template-columns:minmax(0,1fr);padding-top:0}.steps::before,.steps li::before{display:none}}
+</style>
+<section class="band line" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="head"><h2 id="how-h">How it works</h2><p>Three steps, and you can stop after any of them.</p></div>
+    <ol class="steps">
+      <li><span class="n">STEP 01</span><b>Find</b><p>The two-minute check, or a 30-minute conversation about your biggest gap.</p><em>You get: a short list of what matters most</em></li>
+      <li><span class="n">STEP 02</span><b>Fix</b><p>The most important gap first, with a fixed scope and a clear result.</p><em>You get: the work done, and proof it is done</em></li>
+      <li><span class="n">STEP 03</span><b>Keep</b><p>Documentation, training and a handover your own team owns.</p><em>You get: a team that can run it without me</em></li>
+    </ol>
   </div>
 </section>
 
 <style>
 .finder{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,3vw,40px);align-items:start}
 .plat{display:grid;gap:14px}
-.plat p{font-size:14px;color:var(--muted);margin-bottom:-6px}
+.plat p{font:600 12px/1.3 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--band-muted);margin-bottom:-4px}
 .plat .row{display:flex;flex-wrap:wrap;gap:8px}
 .inc{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(22px,3vw,36px);display:grid;gap:16px}
 .inc h3{font-size:clamp(26px,2.6vw,34px)}
@@ -153,20 +218,26 @@
 @media (max-width:860px){.flow{grid-template-columns:minmax(0,1fr)}.flow div+div{border-left:0;border-top:1.5px solid var(--ink)}}
 @media (max-width:560px){.builds{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band line" id="how" aria-labelledby="how-h">
+<section class="band line" id="building" aria-labelledby="b-h">
   <div class="wrap">
-    <div class="head"><h2 id="how-h">How it works</h2></div>
-    <div class="flow">
-      <div><b>Find</b><p>The two-minute check, or a 30-minute conversation about your biggest gap.</p></div>
-      <div><b>Fix</b><p>The most important gap first, with a fixed scope and a clear result.</p></div>
-      <div><b>Keep</b><p>Documentation, training and a handover your own team owns.</p></div>
-    </div>
     <div class="head"><h2 id="b-h">What I'm building</h2><p>Working demos in a test environment with made-up data. Each one ships as a short video on LinkedIn.</p></div>
     <div class="builds">
       <article class="build"><span class="status">Demo in progress</span><h3>New school, day one</h3><p>A school joins a trust: accounts, email, groups and devices created from one approved list.</p><span class="stack">Entra ID · Google Admin · Power Automate</span></article>
       <article class="build"><span class="status">Demo in progress</span><h3>The absence follow-up</h3><p>From the first missed session to a logged call home, with every step recorded.</p><span class="stack">Power Automate · Forms · Teams</span></article>
       <article class="build"><span class="status">Demo in progress</span><h3>Funded hours, checked</h3><p>A small tool for nurseries to track eligibility codes, renewals and termly claims.</p><span class="stack">Google Sheets · Apps Script</span></article>
       <article class="build"><span class="status">Demo in progress</span><h3>Attendance, live</h3><p>A live attendance report that updates itself, instead of a spreadsheet built by hand.</p><span class="stack">Power BI · Looker Studio</span></article>
+    </div>
+  </div>
+</section>
+<section class="band line" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="head"><h2 id="faq-h">Practical questions</h2><p>The things school business managers and heads usually ask first.</p></div>
+    <div class="faq">
+      <details><summary>Do we have to buy anything new?</summary><p>No. Every piece of work starts with the tools you already pay for. If something new is genuinely needed, you get the reasons and the options in writing, and the decision stays with you.</p></details>
+      <details><summary>How is the work priced?</summary><p>Each piece of work has a fixed scope and a fixed price, agreed before anything starts, so there are no surprise day rates.</p></details>
+      <details><summary>Will you need access to our systems and data?</summary><p>Only the access the work needs, for as long as it needs it, and read-only wherever a review allows. Personal data stays in your own systems, and the demos on this site use made-up data.</p></details>
+      <details><summary>Can you work alongside our IT provider or technician?</summary><p>Yes. The aim is to make their job easier, not to work around them, and the Keep step leaves them with documentation they can use.</p></details>
+      <details><summary>What if we are a small nursery or primary school?</summary><p>Start with the readiness check. It is built for small teams too, and most quick wins in small settings come from switching on what the licence already includes.</p></details>
     </div>
   </div>
 </section>
@@ -181,7 +252,7 @@
 </footer>
 <a class="btn v float off" id="float" href="check.html">Take the 2-minute check</a>
 <p class="live" id="live" aria-live="polite"></p>
-<script src="site.js?v=3"></script>
+<script src="site.js?v=4"></script>
 <script>
 {
 const $ = id => document.getElementById(id);

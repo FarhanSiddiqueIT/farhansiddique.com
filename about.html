@@ -17,7 +17,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#2c2f34">
-<link rel="stylesheet" href="site.css?v=3">
+<link rel="stylesheet" href="site.css?v=4">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are the DfE digital and technology standards?","acceptedAnswer":{"@type":"Answer","text":"They are the Department for Education's standards for technology in schools and colleges. DfE says the cyber security and filtering and monitoring standards should already be met, and all six core standards (broadband, wireless network, network switching, digital leadership and governance, filtering and monitoring, and cyber security) by 2030."}},{"@type":"Question","name":"What does RPA cyber cover require?","acceptedAnswer":{"@type":"Answer","text":"To be eligible for cyber cover under the Risk Protection Arrangement, a school needs offline backups, staff who have completed NCSC cyber security training, registration with Police CyberAlarm, and a cyber response plan."}},{"@type":"Question","name":"Are AI tools already included in our Microsoft 365 or Google Workspace licence?","acceptedAnswer":{"@type":"Answer","text":"Often, yes. Microsoft says Copilot Chat is available at no extra cost with Microsoft 365 A1, A3 and A5 licences when signed in with a school account. Google includes the Gemini app and NotebookLM in all Google Workspace for Education editions free of charge. Both need the right settings and a policy before rollout."}},{"@type":"Question","name":"How do you move a school into a trust's Microsoft 365 or Google Workspace?","acceptedAnswer":{"@type":"Answer","text":"Plan identity first: naming, licences and who owns which data. Then move accounts, email, files and devices in stages, starting with willing staff. Check each stage with the people who own the data, and keep the old system readable until they sign off."}},{"@type":"Question","name":"Do you work with nurseries and early years settings?","acceptedAnswer":{"@type":"Answer","text":"Yes. Nurseries need the same foundations as schools, such as secure accounts, tested backups and simple automation, sized for a small team and budget. Funded-hours administration and parent communication are common places to start."}},{"@type":"Question","name":"Do you only work with Microsoft?","acceptedAnswer":{"@type":"Answer","text":"No. Much of my work is in Microsoft 365, but many schools run Google Workspace for Education. I work across both, and with the management information, finance and safeguarding systems they connect to."}}]}</script>
 </head>
 <body>
@@ -37,12 +37,6 @@
 .facts{display:grid;gap:22px;border-top:1.5px solid var(--ink);padding-top:20px}
 .facts h3{font-size:20px;margin-bottom:6px}.facts p,.facts li{color:var(--muted)}.facts ul{list-style:none;padding:0;display:grid;gap:8px}
 @media (max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
-.faq{max-width:860px;border-top:1.5px solid var(--ink)}.faq details{border-bottom:1px solid var(--rule)}
-.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:800 clamp(20px,2vw,24px)/1.15 var(--head)}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-family:var(--body);font-weight:400;font-size:26px;line-height:1;transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding-bottom:22px;color:var(--muted);max-width:70ch}
 </style>
 <section class="pagehead" aria-labelledby="h1">
   <div class="wrap about">
@@ -60,6 +54,20 @@
       <div><h3>Works across</h3><p>Microsoft 365, Google Workspace for Education, Azure, Power Platform, and the MIS, finance and safeguarding systems they connect to.</p></div>
       <div><h3>Education</h3><ul><li>MSc Computing, Teesside University</li><li>BSc Software Engineering, Mirpur University of Science and Technology</li></ul></div>
     </div>
+  </div>
+</section>
+<style>
+.princ{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.princ li{padding:22px;border-radius:18px;background:var(--soft);display:grid;gap:8px;align-content:start}
+.princ .n{font:600 12px/1 var(--mono);letter-spacing:.07em;color:var(--vt)}
+.princ b{font:800 22px/1.1 var(--head)}.princ p{font-size:15px;color:var(--muted)}
+@media (max-width:1100px){.princ{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.princ{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band line" id="how-i-work" aria-labelledby="hiw-h">
+  <div class="wrap">
+    <div class="head"><h2 id="hiw-h">How I work</h2><p>Five promises that apply to every piece of work.</p></div>
+    <ol class="princ"><li><span class="n">01</span><b>Start with what you already own</b><p>Every piece of work begins with the licences and systems you already pay for. New spending comes last, with reasons in writing.</p></li><li><span class="n">02</span><b>Fixed scope, fixed price</b><p>You know what will be done, what it costs and what you get before anything starts.</p></li><li><span class="n">03</span><b>Plain English</b><p>Reports written for heads, business managers and governors, not for engineers.</p></li><li><span class="n">04</span><b>Least access</b><p>Only the access the work needs, for as long as it needs it. Personal data stays in your systems.</p></li><li><span class="n">05</span><b>Your team owns it</b><p>Documentation, short guides and a handover, so nothing depends on me afterwards.</p></li></ol>
   </div>
 </section>
 <section class="band line" id="faq" aria-labelledby="faq-h">
@@ -86,7 +94,7 @@
 </footer>
 <a class="btn v float off" id="float" href="check.html">Take the 2-minute check</a>
 <p class="live" id="live" aria-live="polite"></p>
-<script src="site.js?v=3"></script>
+<script src="site.js?v=4"></script>
 
 </body>
 </html>

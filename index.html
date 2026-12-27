@@ -17,7 +17,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#2c2f34">
-<link rel="stylesheet" href="site.css?v=3">
+<link rel="stylesheet" href="site.css?v=4">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://farhansiddique.com/#website","url":"https://farhansiddique.com/","name":"Farhan Siddique","inLanguage":"en-GB","publisher":{"@id":"https://farhansiddique.com/#person"}},{"@type":"Person","@id":"https://farhansiddique.com/#person","name":"Farhan Siddique","url":"https://farhansiddique.com/","description":"Education technology entrepreneur helping nurseries, schools, trusts and colleges with cyber security, the DfE digital standards, licence value, admin automation and AI governance.","address":{"@type":"PostalAddress","addressRegion":"Greater Manchester","addressCountry":"GB"},"sameAs":["https://uk.linkedin.com/in/farhansiddique-"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Teesside University"},{"@type":"CollegeOrUniversity","name":"Mirpur University of Science and Technology"}],"knowsAbout":["Education technology","Cyber security in schools","DfE digital and technology standards","Microsoft 365 for education","Google Workspace for Education","Power Platform","Process automation","AI governance in schools"]}]}</script>
 </head>
 <body>
@@ -36,7 +36,28 @@
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero-text{display:flex;flex-direction:column;gap:22px}
 .hero h1{font-size:clamp(48px,6vw,84px);line-height:.98}
-.hl{white-space:nowrap;text-decoration:underline;text-decoration-color:var(--v);text-decoration-thickness:.13em;text-underline-offset:.09em;text-decoration-skip-ink:none}
+.hl{white-space:nowrap;background:linear-gradient(var(--v),var(--v)) no-repeat 0 calc(100% - .02em)/100% .13em;padding-bottom:.06em}
+@media (prefers-reduced-motion:no-preference){.hl{animation:ul .9s cubic-bezier(.6,0,.2,1) .35s both}}
+@keyframes ul{from{background-size:0% .13em}}
+.packets{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 85% 80% at 75% 35%,#000 25%,transparent 85%);mask-image:radial-gradient(ellipse 85% 80% at 75% 35%,#000 25%,transparent 85%)}
+.packets i{position:absolute;opacity:0}
+.packets .h{left:0;height:2px;width:90px;background:linear-gradient(90deg,transparent,var(--v))}
+.packets .v{top:0;width:2px;height:90px;background:linear-gradient(180deg,transparent,var(--v))}
+@media (prefers-reduced-motion:no-preference){.packets .h{animation:px var(--d,9s) linear var(--w,0s) infinite}.packets .v{animation:py var(--d,9s) linear var(--w,0s) infinite}}
+@keyframes px{0%{transform:translateX(-100px);opacity:0}8%{opacity:.85}85%{opacity:.85}100%{transform:translateX(var(--run,1400px));opacity:0}}
+@keyframes py{0%{transform:translateY(-100px);opacity:0}8%{opacity:.85}85%{opacity:.85}100%{transform:translateY(var(--run,900px));opacity:0}}
+.feed{grid-column:1/-1;display:flex;align-items:center;gap:18px;margin-top:0;padding-top:18px;border-top:1px solid var(--rule);min-width:0}
+.feed>b{flex:none;font:600 12px/1.3 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--ink);display:flex;align-items:center;gap:8px}
+.feed>b::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--v);box-shadow:0 0 0 3px color-mix(in srgb,var(--v) 25%,transparent)}
+.feed-win{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.feed ul{list-style:none;margin:0;padding:0;display:flex;gap:10px;width:max-content}
+.feed li{display:flex;align-items:center;gap:8px;white-space:nowrap;padding:8px 14px;border-radius:999px;background:var(--soft);font-size:14px;color:var(--ink)}
+.feed li em{font-style:normal;color:var(--v);font-weight:700}
+.feed li::before{content:"";width:14px;height:14px;flex:none;border-radius:50%;background:var(--v) url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 14 14%27%3E%3Cpath d=%27M4 7.2l2 2 4-4.4%27 fill=%27none%27 stroke=%27%2325272b%27 stroke-width=%271.8%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/14px no-repeat}
+@media (prefers-reduced-motion:no-preference){.feed ul{animation:feed 60s linear infinite}.feed-win:hover ul,.feed-win:focus-within ul{animation-play-state:paused}}
+@keyframes feed{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.feed-win{overflow-x:auto}}
+@media (max-width:700px){.feed{flex-direction:column;align-items:stretch;gap:12px}.packets .v{display:none}}
 .lede{font-size:clamp(17px,1.4vw,20px);color:var(--muted);max-width:44ch}
 .works{font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;border-top:1px solid var(--rule);padding-top:18px}
 .works b{color:var(--ink);font:600 12px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase}
@@ -96,6 +117,7 @@
 }
 </style>
 <section class="hero grid-bg" aria-labelledby="h1">
+  <div class="packets" aria-hidden="true"><i class="h" style="--d:11s;--w:.5s"></i><i class="h" style="--d:14s;--w:5s"></i><i class="v" style="--d:9s;--w:2s"></i><i class="v" style="--d:12s;--w:7s"></i></div>
   <div class="wrap hero-grid">
     <div class="hero-text">
       <p class="tag">Education technology, automation and AI</p>
@@ -121,6 +143,7 @@
         </ol>
       </figure>
     </div>
+    <div class="feed" aria-label="Examples of everyday tasks that can be automated"><b>What automation looks like</b><div class="feed-win" tabindex="0"><ul><li>Absence call <em>&rarr;</em> logged in the MIS <em>&rarr;</em> follow-up text sent</li><li>Trip consent <em>&rarr;</em> signed online <em>&rarr;</em> list updated</li><li>New starter <em>&rarr;</em> account, email and laptop ready on day one</li><li>Funded hours <em>&rarr;</em> checked against the register</li><li>Attendance <em>&rarr;</em> live report for leaders every morning</li><li>Phishing email <em>&rarr;</em> reported in one click</li><li>Leaver <em>&rarr;</em> accounts closed, licences reclaimed</li><li>Governor question <em>&rarr;</em> evidence in one place</li><li aria-hidden="true">Absence call <em>&rarr;</em> logged in the MIS <em>&rarr;</em> follow-up text sent</li><li aria-hidden="true">Trip consent <em>&rarr;</em> signed online <em>&rarr;</em> list updated</li><li aria-hidden="true">New starter <em>&rarr;</em> account, email and laptop ready on day one</li><li aria-hidden="true">Funded hours <em>&rarr;</em> checked against the register</li><li aria-hidden="true">Attendance <em>&rarr;</em> live report for leaders every morning</li><li aria-hidden="true">Phishing email <em>&rarr;</em> reported in one click</li><li aria-hidden="true">Leaver <em>&rarr;</em> accounts closed, licences reclaimed</li><li aria-hidden="true">Governor question <em>&rarr;</em> evidence in one place</li></ul></div></div>
   </div>
 </section>
 
@@ -148,7 +171,7 @@
 
 <style>
 .countdown{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:24px}
-.countdown span{padding:7px 14px;border-radius:999px;font:600 13px/1.2 var(--mono);letter-spacing:.03em;border:1.5px solid var(--ink)}
+.countdown span{padding:7px 15px;border-radius:999px;font:600 15px/1.2 var(--body);font-variant-numeric:tabular-nums lining-nums;border:1.5px solid var(--ink)}
 .countdown span.now{background:var(--v);border-color:var(--v);color:var(--onv)}
 .road{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
 .stop{width:100%;height:100%;min-height:104px;display:flex;flex-direction:column;justify-content:center;gap:4px;text-align:left;border:0;cursor:pointer;background:var(--soft);color:var(--ink);padding:16px 34px 16px 30px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%,22px 50%);transition:background .2s,transform .2s}
@@ -206,6 +229,29 @@
     </div>
   </div>
 </section>
+<style>
+.who{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(24px,3vw,40px);border-radius:24px;background:var(--soft)}
+.who-id{display:flex;gap:18px;align-items:center}
+.who-id svg{width:84px;height:70px;flex:none}
+.who-id h2{font-size:clamp(28px,2.8vw,36px)}
+.who-id p{color:var(--muted);font-size:15px;margin-top:4px}
+.who ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.who li{display:grid;gap:6px;align-content:start;border-top:2px solid var(--v);padding-top:12px}
+.who li b{font:800 20px/1.1 var(--head)}.who li span{font-size:14px;color:var(--muted)}
+.who .ctas{grid-column:1/-1}
+@media (max-width:900px){.who{grid-template-columns:minmax(0,1fr)}.who ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0" aria-labelledby="who-h">
+  <div class="wrap who">
+    <div class="who-id"><svg viewBox="0 0 48 40" aria-hidden="true" focusable="false"><path fill="#ff4a1c" d="M8 0H35L47 20L35 40H8A8 8 0 0 1 0 32V8A8 8 0 0 1 8 0Z"/><path fill="#25272b" d="M6.39 29.75Q6.06 29.75 6.06 29.39V10.61Q6.06 10.25 6.39 10.25H16.21Q16.54 10.25 16.54 10.61V13.35Q16.54 13.7 16.21 13.7H9.96V18.53H15.35Q15.65 18.53 15.65 18.91V21.53Q15.65 21.89 15.35 21.89H9.96V29.39Q9.96 29.75 9.63 29.75ZM23.81 29.99Q20.53 29.99 19.13 28.44Q17.73 26.89 17.97 24.09Q18 23.68 18.33 23.68H21.48Q21.81 23.68 21.78 24.09Q21.72 25.31 22.26 25.98Q22.79 26.65 23.92 26.65Q25.03 26.65 25.55 26.18Q26.07 25.7 26.07 24.72Q26.07 24.18 25.92 23.75Q25.77 23.32 25.43 22.98Q25.09 22.63 24.49 22.31L21.3 20.37Q19.55 19.33 18.8 18.09Q18.06 16.86 18.09 15.01Q18.12 12.6 19.53 11.31Q20.95 10.01 23.75 10.01Q26.84 10.01 28.36 11.49Q29.88 12.96 29.64 15.7Q29.58 16.2 29.28 16.2H26.1Q25.74 16.2 25.8 15.7Q25.89 14.69 25.4 14.02Q24.91 13.35 23.87 13.35Q22.94 13.35 22.47 13.76Q21.99 14.18 21.96 15.04Q21.96 15.88 22.36 16.41Q22.76 16.95 23.6 17.42L26.75 19.3Q27.94 20.01 28.64 20.77Q29.34 21.53 29.66 22.47Q29.97 23.41 29.94 24.72Q29.94 27.28 28.48 28.63Q27.02 29.99 23.81 29.99Z"/></svg><div><h2 id="who-h">Who you'll work with</h2><p>Farhan Siddique, Greater Manchester. MSc Computing, Teesside University. Years inside UK education technology.</p></div></div>
+    <ul>
+      <li><b>What you already own</b><span>Licences and systems you pay for come first. New spending comes last.</span></li>
+      <li><b>Fixed scope, fixed price</b><span>Agreed before anything starts, in plain English.</span></li>
+      <li><b>Your team owns it</b><span>Documentation and a handover, so nothing depends on me.</span></li>
+    </ul>
+    <div class="ctas"><a class="btn" href="about.html">More about me</a><a class="btn" href="services.html#how">How it works</a></div>
+  </div>
+</section>
 </main>
 <footer class="band dark contact" id="contact" aria-labelledby="ct-h">
   <div class="wrap">
@@ -217,7 +263,7 @@
 </footer>
 <a class="btn v float off" id="float" href="check.html">Take the 2-minute check</a>
 <p class="live" id="live" aria-live="polite"></p>
-<script src="site.js?v=3"></script>
+<script src="site.js?v=4"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -226,6 +272,20 @@ const nums = [...document.querySelectorAll('.stat b')];
 const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { nums.forEach(n => window.fsCount(n, n.dataset.n, true)); io.disconnect(); } }, {threshold:0.4});
 io.observe($('numbers'));
 
+/* data packets travelling along the hero grid */
+{
+  const hero = document.querySelector('.hero'), ps = hero && hero.querySelectorAll('.packets i');
+  const place = () => {
+    const w = hero.clientWidth, h = hero.clientHeight, snap = v => Math.round(v / 32) * 32 - 1;
+    const tops = [0.08, 0.86], lefts = [0.58, 0.94];
+    let hi = 0, vi = 0;
+    ps.forEach(p => {
+      if (p.classList.contains('h')) { p.style.top = snap(h * tops[hi++ % 2]) + 'px'; p.style.setProperty('--run', (w + 120) + 'px'); }
+      else { p.style.left = snap(w * lefts[vi++ % 2]) + 'px'; p.style.setProperty('--run', (h + 120) + 'px'); }
+    });
+  };
+  if (ps && ps.length) { place(); if ('ResizeObserver' in window) new ResizeObserver(place).observe(hero); }
+}
 /* journey line across the step tops */
 {
   const fig = document.querySelector('.ladder'), ol = fig && fig.querySelector('ol');
