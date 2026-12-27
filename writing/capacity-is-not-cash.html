@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Capacity is not cash: three corrections for an honest AI business case | Farhan Siddique</title>
+<meta name="description" content="Most AI business cases in education multiply minutes by volume and call it a saving. Three corrections make the case honest: net off review, separate capacity from cash, and price the running costs.">
+<meta name="author" content="Farhan Siddique">
+<link rel="canonical" href="https://farhansiddique.com/writing/capacity-is-not-cash.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Capacity is not cash: three corrections for an honest AI business case">
+<meta property="og:description" content="Most AI business cases in education multiply minutes by volume and call it a saving. Three corrections make the case honest: net off review, separate capacity from cash, and price the running costs.">
+<meta property="og:url" content="https://farhansiddique.com/writing/capacity-is-not-cash.html">
+<meta property="og:site_name" content="Farhan Siddique">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Capacity is not cash: three corrections for an honest AI business case", "description": "Most AI business cases in education multiply minutes by volume and call it a saving. Three corrections make the case honest: net off review, separate capacity from cash, and price the running costs.", "inLanguage": "en-GB", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://farhansiddique.com/writing/capacity-is-not-cash.html", "author": {"@type": "Person", "@id": "https://farhansiddique.com/#person", "name": "Farhan Siddique", "url": "https://farhansiddique.com/", "sameAs": ["https://uk.linkedin.com/in/farhansiddique-"]}}</script>
+<style>
+@font-face{font-family:"Instrument Sans";font-weight:400;font-display:swap;src:url("../fonts/is-400.woff2") format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:600;font-display:swap;src:url("../fonts/is-600.woff2") format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:700;font-display:swap;src:url("../fonts/is-700.woff2") format("woff2")}
+@font-face{font-family:"Sofia Sans Condensed";font-weight:800;font-display:swap;src:url("../fonts/ssc-800.woff2") format("woff2")}
+:root{color-scheme:light;--bg:#fff;--ink:#111;--muted:#4d4d4d;--rule:#e1e1e1;--soft:#f4f3f1;--v:#ff4a1c;--vt:#c4300c;
+--head:"Sofia Sans Condensed","Arial Narrow",system-ui,sans-serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+--g:max(5vw,16px,env(safe-area-inset-left,0px));--gr:max(5vw,16px,env(safe-area-inset-right,0px))}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#120d0b;--ink:#f3eee9;--muted:#c2b8b0;--rule:#2f2522;--soft:#1c1512;--vt:#ff7a55}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#120d0b;--ink:#f3eee9;--muted:#c2b8b0;--rule:#2f2522;--soft:#1c1512;--vt:#ff7a55}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.72 var(--body);overflow-x:clip}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--vt);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px}.skip:focus{left:16px}
+.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--rule);padding-left:var(--g);padding-right:var(--gr)}
+.bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{font:800 24px/1 var(--head);text-decoration:none}
+.bar nav{display:flex;gap:4px 20px;flex-wrap:wrap;font-size:15px;font-weight:600}
+.bar nav a{text-decoration:none;padding:10px 0}
+main{padding:clamp(40px,6vw,80px) var(--gr) 64px var(--g)}
+article{max-width:720px;margin:0 auto}
+.kicker{font-size:15px;font-weight:600;color:var(--vt);margin:0 0 14px}
+h1{font:800 clamp(38px,5vw,56px)/1.05 var(--head);margin:0 0 18px}
+.dek{font-size:20px;line-height:1.5;color:var(--muted);margin:0 0 18px}
+.meta{font-size:15px;color:var(--muted);padding-bottom:22px;border-bottom:1px solid var(--rule);margin-bottom:28px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin-bottom:32px;font-size:15px}
+.toc b{display:block;margin-bottom:6px}
+.toc ol{margin:0;padding-left:1.2em;display:grid;gap:4px}
+.toc a{text-decoration:none;color:var(--muted)}.toc a:hover{color:var(--ink);text-decoration:underline}
+article h2{font:800 clamp(26px,3vw,32px)/1.1 var(--head);margin:44px 0 12px}
+article p{margin:0 0 1.05em}
+article ol,article ul{padding-left:1.3em;display:grid;gap:.5em;margin:0 0 1.05em}
+blockquote{margin:32px 0;background:var(--v);color:#111;padding:clamp(22px,3vw,32px);border-radius:4px;font:800 clamp(26px,3vw,34px)/1.1 var(--head)}
+.author{margin-top:48px;padding:22px;border:1.5px solid var(--ink);border-radius:16px;font-size:16px;display:grid;gap:10px}
+.author b{font:800 22px/1.1 var(--head)}
+.btn{display:inline-flex;align-items:center;justify-self:start;min-height:48px;padding:11px 22px;border-radius:999px;background:var(--v);color:#111;font-weight:600;text-decoration:none}
+.more{max-width:720px;margin:48px auto 0;font-size:16px}
+.more h2{font:800 26px/1.1 var(--head);margin:0 0 10px}
+.more ul{padding-left:1.2em;display:grid;gap:6px}
+footer{border-top:1px solid var(--rule);padding:24px var(--gr) 32px var(--g);font-size:14px;color:var(--muted)}
+footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="bar"><a class="brand" href="../index.html">Farhan Siddique</a><nav aria-label="Main"><a href="../gaps.html">The gaps</a><a href="../check.html">Readiness check</a><a href="../services.html">Services</a><a href="../writing.html">Writing</a><a href="https://uk.linkedin.com/in/farhansiddique-" rel="noopener">LinkedIn</a></nav></div></header>
+<main id="main">
+<article>
+<p class="kicker">Perspective</p>
+<h1>Capacity is not cash</h1>
+<p class="dek">A short note on the economics of AI in schools, colleges and universities.</p>
+<p class="meta"><span>By Farhan Siddique</span><span>2 min read</span></p>
+
+<p>Most AI business cases I read make the same move. They multiply minutes saved by volume by an hourly rate, call the result a saving and set it against the licence. The arithmetic is fine. The conclusion usually is not.</p>
+<p>Three corrections make the case honest.</p>
+<h2 id="net-off-the-review">Net off the review</h2>
+<p>If an agent saves nine minutes on a case and a person spends two minutes checking it, the saving is seven minutes, not nine. Promise your board human review and then leave it out of the business case, and you have written two documents that cannot both be true.</p>
+<h2 id="separate-capacity-from-cash">Separate capacity from cash</h2>
+<p>Released time is valuable, but it turns into money only when something changes: a vacancy left unfilled, agency or overtime spend reduced, or growth absorbed without new posts. Each of those is a management decision, not a technology outcome. A good business case says which one it relies on, and who will make it.</p>
+<h2 id="price-the-running">Price the running, not the buying</h2>
+<p>Usage-based charges grow with adoption, which is exactly what you hope will happen. Model the cost at full adoption rather than pilot volume, and ask the supplier for a hard monthly cap.</p>
+<p>Put together, the question changes from "what will this save?" to "what will we do with the time, and what will it cost to keep running?" It is a less exciting question, and a far better one. The hours calculator on my services page is built around it.</p>
+
+<aside class="author" aria-label="About the author"><b>Farhan Siddique</b><span>Education technology entrepreneur in Greater Manchester. I help nurseries, schools, trusts, colleges and universities close the gaps in cyber security, the DfE standards, admin automation and AI.</span><a class="btn" href="https://uk.linkedin.com/in/farhansiddique-" rel="noopener">Talk to me on LinkedIn</a></aside>
+</article>
+<section class="more" aria-labelledby="more-h"><h2 id="more-h">More writing</h2><ul><li><a href="own-the-handovers.html">Own the handovers: where AI should take responsibility in higher education</a></li><li><a href="the-third-time.html">The third time: when a repeatable integration becomes a product</a></li></ul></section>
+</main>
+<footer><div><span>© 2026 Farhan Siddique. Views are my own.</span><a href="../index.html">Home</a></div></footer>
+</body>
+</html>
