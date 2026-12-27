@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The gaps | Farhan Siddique</title>
+<meta name="description" content="Nine technology gaps costing nurseries, schools, trusts and colleges time and money, from cyber attacks and the DfE 2030 standards to unused licences, admin overload and AI without a policy.">
+<meta name="author" content="Farhan Siddique">
+<link rel="canonical" href="https://farhansiddique.com/gaps.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The gaps | Farhan Siddique">
+<meta property="og:description" content="Nine technology gaps costing nurseries, schools, trusts and colleges time and money, from cyber attacks and the DfE 2030 standards to unused licences, admin overload and AI without a policy.">
+<meta property="og:url" content="https://farhansiddique.com/gaps.html">
+<meta property="og:site_name" content="Farhan Siddique">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">Farhan Siddique</a>
+    <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><a href="gaps.html" aria-current="page">The gaps</a><a href="check.html">Readiness check</a><a href="services.html">Services</a><a href="writing.html">Writing</a><a href="about.html">About</a><a class="cta" href="about.html#contact">Talk to me</a></nav>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+<style>
+.nx{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,3vw,40px);align-items:start}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tabs{display:grid;gap:6px}
+.tab{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:baseline;gap:4px 14px;text-align:left;background:none;border:1px solid var(--band-rule);border-radius:14px;padding:12px 16px;min-height:56px;color:var(--band-ink);cursor:pointer;transition:background .15s,border-color .15s}
+.tab b{font:800 26px/1 var(--head);white-space:nowrap}
+.tab span{font-size:15px;font-weight:600}
+.tab:hover{border-color:var(--band-ink)}
+.tab[aria-selected=true]{background:var(--v);border-color:var(--v);color:#111}
+.stage{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(22px,3.4vw,44px);display:grid;gap:18px;min-height:560px;align-content:start}
+.st-phases{display:flex;flex-wrap:wrap;gap:6px}.st-phases span{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--soft)}
+.st-num{font:800 clamp(64px,10vw,140px)/.9 var(--head);letter-spacing:-.02em}
+.st-nl{font-size:18px;color:var(--muted);max-width:46ch;margin-top:-4px}
+.st-hook{font-size:clamp(26px,2.8vw,36px)}
+.viz{display:grid;gap:10px}
+.vrow{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 4.2em;align-items:center;gap:12px;font-size:15px}
+.vtrack{height:22px;background:var(--soft);border-radius:4px;overflow:hidden}
+.vfill{height:100%;background:var(--v);width:0;transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.vrow em{font-style:normal;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.vlist{display:flex;flex-wrap:wrap;gap:8px}.vlist span{padding:6px 12px;border-radius:999px;border:1.5px solid var(--ink);font-size:14px;font-weight:600}
+.vlist span.hot{background:var(--v);border-color:var(--v);color:#111}
+.st-more{font-size:16px;color:var(--muted)}
+.st-fix{border-top:1px solid var(--rule);padding-top:16px;display:grid;gap:6px}
+.st-fix b{font-size:15px}
+.st-src{font-size:13px;color:var(--muted)}
+@media (max-width:900px){.nx{grid-template-columns:minmax(0,1fr)}.tabs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.tab{flex:none;scroll-snap-align:start;grid-template-columns:auto}.stage{min-height:0}}
+@media (max-width:560px){.vrow{grid-template-columns:minmax(0,1fr) 3.6em;row-gap:4px}.vrow .vtrack{grid-column:1 / -1;grid-row:2}}
+</style>
+<section class="band dark" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="head">
+      <h1 id="h1">The gaps, by the numbers</h1>
+      <p>Nine gaps costing education time, money and sleep. Pick one to see the evidence and the fix, or filter by the kind of organisation you run.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter by phase" id="filters">
+      <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-f="early" aria-pressed="false">Early years</button>
+      <button class="chip" type="button" data-f="primary" aria-pressed="false">Primary</button>
+      <button class="chip" type="button" data-f="secondary" aria-pressed="false">Secondary</button>
+      <button class="chip" type="button" data-f="trust" aria-pressed="false">Trusts</button>
+      <button class="chip" type="button" data-f="fe" aria-pressed="false">Colleges</button>
+      <button class="chip" type="button" data-f="he" aria-pressed="false">Universities</button>
+    </div>
+    <div class="nx">
+      <div class="tabs" role="tablist" aria-label="Gaps" id="gapTabs"></div>
+      <div class="stage" role="tabpanel" id="stage" tabindex="0"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.day-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.switch{display:inline-flex;align-items:center;gap:14px;background:none;border:0;cursor:pointer;font-weight:600;font-size:17px;min-height:48px;padding:0}
+.switch .trk{width:68px;height:38px;border-radius:99px;background:var(--hb);position:relative;transition:background .2s;flex:none}
+.switch .trk::after{content:"";position:absolute;top:4px;left:4px;width:30px;height:30px;border-radius:50%;background:var(--hf);transition:transform .25s}
+.switch[aria-checked=true] .trk{background:var(--v)}.switch[aria-checked=true] .trk::after{transform:translateX(30px);background:#111}
+.timeline{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.moment{border-radius:18px;padding:22px;background:var(--soft);display:grid;gap:8px;align-content:start;transition:background .3s,color .3s}
+.moment time{font:800 30px/1 var(--head)}
+.moment .who{font-size:13px;font-weight:600;color:var(--muted)}
+.after .moment{background:var(--v);color:#111}.after .moment .who{color:#111}
+.day-note{margin-top:16px;font-size:14px;color:var(--muted)}
+@media (max-width:900px){.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.timeline{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="day" aria-labelledby="day-h">
+  <div class="wrap">
+    <div class="day-top">
+      <div class="head" style="margin:0"><h2 id="day-h">The same school day, twice</h2><p>Every gap shows up somewhere in an ordinary day. Flip the switch to see the day with the gaps closed.</p></div>
+      <button class="switch" type="button" role="switch" aria-checked="false" id="daySwitch"><span class="trk" aria-hidden="true"></span><span id="dayLbl">Today</span></button>
+    </div>
+    <ol class="timeline" id="timeline"></ol>
+    <p class="day-note">An illustrative day in a school office, not a real school.</p>
+  </div>
+</section>
+</main>
+<footer class="band dark contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <h2 id="ct-h">Tell me where the time goes.</h2>
+    <p class="leadc">LinkedIn is the simplest way to reach me, and I read every message myself. Send me your readiness check result, or the gap you are facing, and I will tell you honestly whether I can help.</p>
+    <div class="ctas"><a class="btn v" href="https://uk.linkedin.com/in/farhansiddique-" rel="noopener">Message me on LinkedIn</a><a class="btn" style="border-color:var(--band-ink)" href="check.html">Take the check first</a></div>
+    <div class="foot"><span>© 2026 Farhan Siddique. Views are my own. No cookies, no analytics.</span><nav aria-label="Footer"><a href="index.html">Home</a><a href="gaps.html">The gaps</a><a href="check.html">Readiness check</a><a href="services.html">Services</a><a href="writing.html">Writing</a><a href="about.html">About</a></nav></div>
+  </div>
+</footer>
+<a class="btn v float off" id="float" href="check.html">Take the 2-minute check</a>
+<p class="live" id="live" aria-live="polite"></p>
+<script src="site.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const reduce = window.fsReduce;
+const PH = {early:'Early years', primary:'Primary', secondary:'Secondary', trust:'Trusts', fe:'Colleges', he:'Universities'};
+const ALL = ['early','primary','secondary','trust','fe','he'];
+const gaps = [
+  {id:'cyber', n:'73%', s:'Cyber attacks', nl:'of secondary schools found a cyber breach or attack in the last year', h:'Being hit is now normal. Recovering fast is not.', p:['primary','secondary','trust','fe','he'],
+   viz:{type:'bars', max:100, unit:'%', rows:[['Primary schools',49],['Secondary schools',73],['Colleges',88],['Universities',98]]},
+   more:'Academies using RPA cyber cover must have offline backups, NCSC training, Police CyberAlarm and a response plan.',
+   fix:'Multi-factor sign-in, backups you have actually restored, a response plan staff know, and the RPA conditions met.', o:['security-standards','Security and standards check'],
+   src:[['DSIT, Cyber security breaches survey 2025/26','https://www.gov.uk/government/statistics/cyber-security-breaches-survey-20252026/cyber-security-breaches-survey-20252026-education-institutions-findings'],['DfE, RPA cyber cover','https://cyber-security-hub.education.gov.uk/risk-protection-arrangement']]},
+  {id:'standards', n:'2 of 6', s:'Standards due now', nl:'core DfE digital standards should already be met: cyber security, and filtering and monitoring. The other four are due by 2030.', h:'2030 is the deadline. Two standards are already overdue.', p:['primary','secondary','trust','fe'],
+   viz:{type:'bars', max:100, unit:'%', rows:[['Primaries with backup broadband',15],['Secondaries with backup broadband',60],['Primaries with Wi-Fi 6',49],['Secondaries with Wi-Fi 6',54]]},
+   more:'Network upgrades need money and holiday windows, so the 2030 work has to be planned years ahead.',
+   fix:'A gap review against all six, and a phased, costed roadmap your governors can approve.', o:['security-standards','Security and standards check'],
+   src:[['DfE, Cyber security standards','https://www.gov.uk/guidance/meeting-digital-and-technology-standards-in-schools-and-colleges/cyber-security-standards-for-schools-and-colleges'],['DfE, Filtering and monitoring standards','https://www.gov.uk/guidance/meeting-digital-and-technology-standards-in-schools-and-colleges/filtering-and-monitoring-standards-for-schools-and-colleges'],['DfE Technology in schools survey 2024–25, via EdTech Innovation Hub','https://www.edtechinnovationhub.com/news/dfe-tech-survey-reveals-major-shifts-in-school-ai-use-digital-strategy-and-infrastructure-gaps']]},
+  {id:'licences', n:'£0', s:'Already paid for', nl:'extra cost for Microsoft 365 Copilot Chat on A1, A3 and A5 licences, and for Gemini and NotebookLM in every Google Workspace for Education edition', h:'Your best new tools may already be in your licence.', p:ALL,
+   viz:{type:'bars', max:100, unit:'%', rows:[['School leaders citing budget as a barrier',95],['Citing the high cost of technology',93]]},
+   more:'Device management, forms, workflow automation and AI chat often sit unused inside licences schools already pay for.',
+   fix:'A licence review that shows what you own, switches on the useful parts safely, and trains staff to use them.', o:['licences','Get more from your licences'],
+   src:[['Microsoft, Copilot in education','https://www.microsoft.com/en-sg/education/products/copilot-in-education'],['Google, Gemini and NotebookLM for Education','https://support.google.com/a/answer/16350447'],['DfE Technology in schools survey 2024–25, via EdTech Innovation Hub','https://www.edtechinnovationhub.com/news/dfe-tech-survey-reveals-major-shifts-in-school-ai-use-digital-strategy-and-infrastructure-gaps']]},
+  {id:'admin', n:'71%', s:'Admin overload', nl:'of teachers say they spend too much time on general admin', h:'Nobody trained to teach so they could chase forms.', p:ALL,
+   viz:{type:'bars', max:100, unit:'%', rows:[['Teachers: too much general admin',71],['Leaders: too much school administration',53]]},
+   more:'Full-time teachers in England average 50.1 hours a week.',
+   fix:'Move consents, absence follow-ups, onboarding and approvals out of paper and spreadsheets, using tools you already own.', o:['automation','Admin automation and reports'],
+   src:[['DfE, Working lives of teachers and leaders, wave 4','https://www.gov.uk/government/publications/working-lives-of-teachers-and-leaders-wave-4']]},
+  {id:'ai', n:'44%', s:'AI without a policy', nl:'of teachers use generative AI at least sometimes, but only 29% have had training on it in the past year', h:'Who is using AI in your setting, and where does the data go?', p:ALL,
+   viz:{type:'bars', max:100, unit:'%', rows:[['Teachers using generative AI',44],['Teachers trained in the past year',29],['Primaries offering AI training',21],['Secondaries offering AI training',25]]},
+   more:'The risk is rarely the tool itself. It is personal data pasted into the wrong one, and output nobody checked.',
+   fix:'A policy people can follow, approved tools switched on with the right data settings, and short, practical training.', o:['ai-policy','AI policy and safe use'],
+   src:[['DfE Technology in schools survey 2024–25, via EdTech Innovation Hub','https://www.edtechinnovationhub.com/news/dfe-tech-survey-reveals-major-shifts-in-school-ai-use-digital-strategy-and-infrastructure-gaps']]},
+  {id:'trusts', n:'49%', s:'Trust growth', nl:'of schools in England are now part of a multi-academy trust', h:'Joining a trust takes a signature. Joining its systems takes a year.', p:['primary','secondary','trust'],
+   viz:{type:'bars', max:383, unit:'', rows:[['Trusts with 10+ schools, 2015',43],['Trusts with 10+ schools, 2026',383]]},
+   more:'Every school that joins brings its own accounts, email, devices and data to merge.',
+   fix:'Bring each new school onto the trust\u2019s Microsoft 365 or Google Workspace without losing a week of teaching.', o:['trusts','Trust integration'],
+   src:[['FFT Education Datalab, MAT briefing 2026','https://ffteducationdatalab.org.uk/wp-content/uploads/2026/07/FFT-MAT-Briefing-FINAL.pdf']]},
+  {id:'rolls', n:'726,000', s:'Falling rolls', nl:'fewer state-funded pupils projected in England between 2026 and 2031', h:'Fewer learners, same overheads.', p:['primary','secondary','trust','fe','he'],
+   viz:{type:'bars', max:100, unit:'%', rows:[['Universities forecasting a deficit, 2026\u201327',31]]},
+   more:'From August 2028, English universities are also due to pay a \u00a3925 levy per international student a year.',
+   fix:'Find duplicate systems, licences and re-keying, so savings come from processes, not people.', o:['licences','Get more from your licences'],
+   src:[['DfE, National pupil projections 2026','https://explore-education-statistics.service.gov.uk/find-statistics/national-pupil-projections/2026'],['Office for Students, December 2026','https://www.officeforstudents.org.uk/media/xktfma0w/financial-sustainability-of-higher-education-providers-in-england-december-2026-update.pdf'],['ICEF Monitor on the levy','https://monitor.icef.com/2026/07/england-government-remains-of-the-view-that-the-international-student-levy-should-go-ahead-implementation-planned-for-august-2028/']]},
+  {id:'nursery', n:'9 months', s:'Funded hours', nl:'the age from which eligible working families can now claim funded childcare', h:'More funded hours means more claims, checks and chasing.', p:['early'],
+   viz:{type:'list', items:['Eligibility codes','Termly funding claims','Renewal reminders','Parent invoices']},
+   more:'Claims run in termly funding blocks, and every code needs checking and renewing on time.',
+   fix:'Simple automations for eligibility, renewals, parent messages and invoices, sized for a nursery.', o:['automation','Admin automation and reports'],
+   src:[['Local authority guidance on funded childcare','https://www.northnorthants.gov.uk/get-help-paying-childcare/free-early-education-and-childcare-children-aged-9-months-and-older']]},
+  {id:'send', n:'538,500', s:'SEND plans', nl:'pupils in England have an education, health and care plan, 6% of all pupils', h:'More plans, more reviews, the same SENCO.', p:['primary','secondary','trust'],
+   viz:{type:'bars', max:15, unit:'%', rows:[['Rise in plans in one year',11.6]]},
+   more:'Each plan brings reviews, evidence and deadlines across school, family and local authority.',
+   fix:'Secure, joined-up workflows for reviews and evidence, so specialists spend their time with children.', o:['automation','Admin automation and reports'],
+   src:[['DfE data reported by ITV, June 2026','https://www.itv.com/news/2026-06-11/record-number-of-children-in-uk-have-special-educational-needs-new-data-shows']]}
+];
+let filterVal = 'all', current = 'cyber';
+function vizHTML(v) {
+  if (v.type === 'bars') return `<div class="viz">${v.rows.map(([l, x]) => `<div class="vrow"><span>${l}</span><div class="vtrack"><div class="vfill" data-w="${(x / v.max * 100).toFixed(1)}"></div></div><em>${x}${v.unit}</em></div>`).join('')}</div>`;
+  return `<div class="vlist">${v.items.map(i => `<span>${i}</span>`).join('')}</div>`;
+}
+function show(id, animate) {
+  const g = gaps.find(x => x.id === id) || gaps[0]; current = g.id;
+  document.querySelectorAll('#gapTabs .tab').forEach(t => { const on = t.dataset.id === g.id; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+  const st = $('stage');
+  st.setAttribute('aria-labelledby', 'tab-' + g.id);
+  st.innerHTML = `<div class="st-phases">${g.p.map(p => `<span>${PH[p]}</span>`).join('')}</div><p class="st-num" id="stNum">${g.n}</p><p class="st-nl">${g.nl}</p><h2 class="st-hook">${g.h}</h2>${vizHTML(g.viz)}<p class="st-more">${g.more}</p><div class="st-fix"><b>What I do</b><p>${g.fix}</p><div class="ctas" style="margin-top:8px"><a class="btn v" href="check.html">Check my setting</a><a class="btn" href="services.html#${g.o[0]}">${g.o[1]}</a></div></div><p class="st-src">Sources: ${g.src.map(([t, u]) => `<a href="${u}" rel="noopener">${t}</a>`).join(' · ')}</p>`;
+  window.fsCount($('stNum'), g.n, animate);
+  const fills = st.querySelectorAll('.vfill');
+  if (animate && !reduce.matches) requestAnimationFrame(() => requestAnimationFrame(() => fills.forEach(f => f.style.width = f.dataset.w + '%')));
+  else fills.forEach(f => f.style.width = f.dataset.w + '%');
+}
+function renderTabs() {
+  const list = gaps.filter(g => filterVal === 'all' || g.p.includes(filterVal));
+  $('gapTabs').innerHTML = list.map(g => `<button type="button" role="tab" class="tab" id="tab-${g.id}" data-id="${g.id}" aria-controls="stage" aria-selected="false" tabindex="-1"><b>${g.n}</b><span>${g.s}</span></button>`).join('');
+  if (!list.some(g => g.id === current)) current = list[0].id;
+}
+function setFilter(f, animate) {
+  filterVal = PH[f] ? f : 'all';
+  document.querySelectorAll('#filters .chip').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.f === filterVal)));
+  renderTabs(); show(current, animate);
+}
+$('filters').addEventListener('click', e => { const c = e.target.closest('.chip'); if (c) { setFilter(c.dataset.f, true); try { history.replaceState(null, '', c.dataset.f === 'all' ? location.pathname : '#' + c.dataset.f); } catch (err) {} } });
+$('gapTabs').addEventListener('click', e => { const t = e.target.closest('.tab'); if (t) { show(t.dataset.id, true); try { history.replaceState(null, '', '#' + t.dataset.id); } catch (err) {} } });
+$('gapTabs').addEventListener('keydown', e => {
+  const tabs = [...document.querySelectorAll('#gapTabs .tab')], i = tabs.indexOf(document.activeElement); if (i < 0) return;
+  const n = tabs.length, nx = {ArrowDown:(i + 1) % n, ArrowRight:(i + 1) % n, ArrowUp:(i - 1 + n) % n, ArrowLeft:(i - 1 + n) % n, Home:0, End:n - 1}[e.key];
+  if (nx === undefined) return; e.preventDefault(); show(tabs[nx].dataset.id, true); tabs[nx].focus();
+});
+function fromHash() {
+  const h = location.hash.slice(1);
+  if (PH[h]) setFilter(h, true);
+  else if (gaps.some(g => g.id === h)) { filterVal = 'all'; current = h; setFilter('all', true); }
+}
+addEventListener('hashchange', fromHash);
+
+/* the same day, twice */
+const DAY = [
+  ['07:40','Office','The absence calls start, from a printed list and a phone.','First-day absence messages went out at registration. The office calls only the pupils flagged as a concern.'],
+  ['08:30','New starter','A teaching assistant arrives. No account, no email, no laptop yet.','Their account, email and laptop were ready the day the contract was signed.'],
+  ['11:15','Parents','A parent asks, again, whether the trip consent arrived.','Consents are collected online and chased automatically. The parent got a confirmation straight away.'],
+  ['13:30','Leaders','The head asks for this week\u2019s attendance figures. Someone starts a spreadsheet.','A live attendance report updates itself from the MIS every morning.'],
+  ['14:45','Security','Someone clicks a convincing phishing email.','Multi-factor sign-in stops the attacker, and the response plan says exactly who does what.'],
+  ['16:30','Governors','A governor asks whether you meet the DfE digital standards. Nobody is sure.','A one-page standards report is up to date, and the governor has it before the meeting.']
+];
+let after = false;
+function renderDay() {
+  $('timeline').innerHTML = DAY.map(([t, w, a, b]) => `<li class="moment"><time>${t}</time><span class="who">${w}</span><p>${after ? b : a}</p></li>`).join('');
+  $('timeline').classList.toggle('after', after);
+  $('daySwitch').setAttribute('aria-checked', String(after)); $('dayLbl').textContent = after ? 'With the gaps closed' : 'Today';
+}
+$('daySwitch').addEventListener('click', () => { after = !after; renderDay(); });
+
+renderTabs(); show(current, false); renderDay();
+if (location.hash) fromHash();
+}
+</script>
+</body>
+</html>
