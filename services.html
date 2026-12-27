@@ -14,6 +14,9 @@
 <meta property="og:site_name" content="Farhan Siddique">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#2c2f34">
 <link rel="stylesheet" href="site.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://farhansiddique.com/#person","name":"Farhan Siddique","url":"https://farhansiddique.com/","makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Security and standards check","description":"A review against the six DfE core digital standards and the RPA cyber conditions, with a dated, costed plan.","areaServed":"GB"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Get more from your licences","description":"A review of Microsoft 365 or Google Workspace for Education licences, switching on included tools such as device management, automation and AI chat.","areaServed":"GB"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Admin automation and reports","description":"Moving consents, follow-ups and approvals to digital flows, and building live reports from a school's own data.","areaServed":"GB"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI policy and safe use","description":"An AI policy, approved tools set up with the right data settings, and staff training.","areaServed":"GB"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Trust integration","description":"Bringing new schools onto a trust's Microsoft 365 or Google Workspace platform.","areaServed":"GB"}}]}</script>
 </head>
@@ -21,7 +24,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="index.html">Farhan Siddique</a>
+    <a class="brand" href="index.html" aria-label="Farhan Siddique, home"><svg viewBox="0 0 48 40" aria-hidden="true" focusable="false"><path fill="#ff4a1c" d="M8 0H35L47 20L35 40H8A8 8 0 0 1 0 32V8A8 8 0 0 1 8 0Z"/><path fill="#25272b" d="M6.39 29.75Q6.06 29.75 6.06 29.39V10.61Q6.06 10.25 6.39 10.25H16.21Q16.54 10.25 16.54 10.61V13.35Q16.54 13.7 16.21 13.7H9.96V18.53H15.35Q15.65 18.53 15.65 18.91V21.53Q15.65 21.89 15.35 21.89H9.96V29.39Q9.96 29.75 9.63 29.75ZM23.81 29.99Q20.53 29.99 19.13 28.44Q17.73 26.89 17.97 24.09Q18 23.68 18.33 23.68H21.48Q21.81 23.68 21.78 24.09Q21.72 25.31 22.26 25.98Q22.79 26.65 23.92 26.65Q25.03 26.65 25.55 26.18Q26.07 25.7 26.07 24.72Q26.07 24.18 25.92 23.75Q25.77 23.32 25.43 22.98Q25.09 22.63 24.49 22.31L21.3 20.37Q19.55 19.33 18.8 18.09Q18.06 16.86 18.09 15.01Q18.12 12.6 19.53 11.31Q20.95 10.01 23.75 10.01Q26.84 10.01 28.36 11.49Q29.88 12.96 29.64 15.7Q29.58 16.2 29.28 16.2H26.1Q25.74 16.2 25.8 15.7Q25.89 14.69 25.4 14.02Q24.91 13.35 23.87 13.35Q22.94 13.35 22.47 13.76Q21.99 14.18 21.96 15.04Q21.96 15.88 22.36 16.41Q22.76 16.95 23.6 17.42L26.75 19.3Q27.94 20.01 28.64 20.77Q29.34 21.53 29.66 22.47Q29.97 23.41 29.94 24.72Q29.94 27.28 28.48 28.63Q27.02 29.99 23.81 29.99Z"/></svg><span class="st" aria-hidden="true"><span>Farhan</span><span>Siddique</span></span></a>
     <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main"><a href="gaps.html">The gaps</a><a href="check.html">Readiness check</a><a href="services.html" aria-current="page">Services</a><a href="writing.html">Writing</a><a href="about.html">About</a><a class="cta" href="about.html#contact">Talk to me</a></nav>
   </div>
@@ -32,7 +35,7 @@
 .svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .offer{border:1.5px solid var(--ink);border-radius:20px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:12px;transition:transform .2s,box-shadow .2s}
 .offer:hover{transform:translateY(-3px);box-shadow:0 12px 0 -6px var(--v)}
-.offer:target{background:var(--v);border-color:var(--v);color:#111}.offer:target .tag,.offer:target ul{color:#111}
+.offer:target{background:var(--v);border-color:var(--v);color:var(--onv)}.offer:target .tag,.offer:target ul{color:var(--onv)}
 .offer p.out{font-size:18px}
 .offer ul{padding-left:1.1em;display:grid;gap:6px;color:var(--muted)}
 .tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}.tools span{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--soft)}
@@ -91,16 +94,16 @@
 .field input:focus-visible{outline:3px solid var(--vt);outline-offset:1px}
 .field input[aria-invalid=true]{border-color:var(--vt);box-shadow:inset 0 0 0 1px var(--vt)}
 .err{font-size:14px;color:var(--vt);margin-top:6px}.err:empty{display:none}
-.out{background:var(--v);color:#111;border-radius:22px;padding:clamp(22px,3vw,36px);display:grid;gap:18px}
+.out{background:var(--v);color:var(--onv);border-radius:22px;padding:clamp(22px,3vw,36px);display:grid;gap:18px}
 .big{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px}
 .big b{font:800 clamp(64px,8vw,112px)/.9 var(--head);font-variant-numeric:tabular-nums}
 .big span{font-size:20px;font-weight:600}
 .sub{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.sub div{border-top:1.5px solid #111;padding-top:10px;display:grid;gap:4px}
+.sub div{border-top:1.5px solid var(--onv);padding-top:10px;display:grid;gap:4px}
 .sub b{font:800 32px/1 var(--head);font-variant-numeric:tabular-nums}
 .sub span{font-size:14px}
 .note{font-size:16px;font-weight:600}
-.out details{font-size:15px;border-top:1px solid rgba(0,0,0,.25);padding-top:12px}
+.out details{font-size:15px;border-top:1px solid rgba(37,39,43,.25);padding-top:12px}
 .out summary{cursor:pointer;font-weight:600;min-height:32px}
 .out details ul{padding-left:1.2em;display:grid;gap:6px;margin-top:8px}
 @media (max-width:1000px){.calc{grid-template-columns:minmax(0,1fr)}}

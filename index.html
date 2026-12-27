@@ -14,6 +14,9 @@
 <meta property="og:site_name" content="Farhan Siddique">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#2c2f34">
 <link rel="stylesheet" href="site.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://farhansiddique.com/#website","url":"https://farhansiddique.com/","name":"Farhan Siddique","inLanguage":"en-GB","publisher":{"@id":"https://farhansiddique.com/#person"}},{"@type":"Person","@id":"https://farhansiddique.com/#person","name":"Farhan Siddique","url":"https://farhansiddique.com/","description":"Education technology entrepreneur helping nurseries, schools, trusts and colleges with cyber security, the DfE digital standards, licence value, admin automation and AI governance.","address":{"@type":"PostalAddress","addressRegion":"Greater Manchester","addressCountry":"GB"},"sameAs":["https://uk.linkedin.com/in/farhansiddique-"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Teesside University"},{"@type":"CollegeOrUniversity","name":"Mirpur University of Science and Technology"}],"knowsAbout":["Education technology","Cyber security in schools","DfE digital and technology standards","Microsoft 365 for education","Google Workspace for Education","Power Platform","Process automation","AI governance in schools"]}]}</script>
 </head>
@@ -21,7 +24,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="index.html">Farhan Siddique</a>
+    <a class="brand" href="index.html" aria-label="Farhan Siddique, home"><svg viewBox="0 0 48 40" aria-hidden="true" focusable="false"><path fill="#ff4a1c" d="M8 0H35L47 20L35 40H8A8 8 0 0 1 0 32V8A8 8 0 0 1 8 0Z"/><path fill="#25272b" d="M6.39 29.75Q6.06 29.75 6.06 29.39V10.61Q6.06 10.25 6.39 10.25H16.21Q16.54 10.25 16.54 10.61V13.35Q16.54 13.7 16.21 13.7H9.96V18.53H15.35Q15.65 18.53 15.65 18.91V21.53Q15.65 21.89 15.35 21.89H9.96V29.39Q9.96 29.75 9.63 29.75ZM23.81 29.99Q20.53 29.99 19.13 28.44Q17.73 26.89 17.97 24.09Q18 23.68 18.33 23.68H21.48Q21.81 23.68 21.78 24.09Q21.72 25.31 22.26 25.98Q22.79 26.65 23.92 26.65Q25.03 26.65 25.55 26.18Q26.07 25.7 26.07 24.72Q26.07 24.18 25.92 23.75Q25.77 23.32 25.43 22.98Q25.09 22.63 24.49 22.31L21.3 20.37Q19.55 19.33 18.8 18.09Q18.06 16.86 18.09 15.01Q18.12 12.6 19.53 11.31Q20.95 10.01 23.75 10.01Q26.84 10.01 28.36 11.49Q29.88 12.96 29.64 15.7Q29.58 16.2 29.28 16.2H26.1Q25.74 16.2 25.8 15.7Q25.89 14.69 25.4 14.02Q24.91 13.35 23.87 13.35Q22.94 13.35 22.47 13.76Q21.99 14.18 21.96 15.04Q21.96 15.88 22.36 16.41Q22.76 16.95 23.6 17.42L26.75 19.3Q27.94 20.01 28.64 20.77Q29.34 21.53 29.66 22.47Q29.97 23.41 29.94 24.72Q29.94 27.28 28.48 28.63Q27.02 29.99 23.81 29.99Z"/></svg><span class="st" aria-hidden="true"><span>Farhan</span><span>Siddique</span></span></a>
     <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main"><a href="gaps.html">The gaps</a><a href="check.html">Readiness check</a><a href="services.html">Services</a><a href="writing.html">Writing</a><a href="about.html">About</a><a class="cta" href="about.html#contact">Talk to me</a></nav>
   </div>
@@ -29,61 +32,88 @@
 </header>
 <main id="main">
 <style>
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(780px,calc(100svh - 64px));padding-left:var(--g)}
-.hero-text{padding-block:clamp(36px,5vw,72px) 40px;padding-right:clamp(16px,3vw,48px);display:flex;flex-direction:column;gap:20px;max-width:620px}
-.hero h1{font-size:clamp(46px,5.6vw,72px)}
-.lede{font-size:clamp(17px,1.35vw,19px);color:var(--muted);max-width:46ch}
-.quick{border:1.5px solid var(--ink);border-radius:18px;padding:18px 20px;display:grid;gap:12px}
-.quick .qt{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;color:var(--muted)}
-.quick .qt b{color:var(--vt)}
-.quick .qq{font:800 22px/1.15 var(--head)}
+.hero{padding:clamp(40px,6vw,88px) var(--gr) clamp(48px,6vw,88px) var(--g)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero-text{display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(48px,6vw,84px);line-height:.98}
+.hl{white-space:nowrap;text-decoration:underline;text-decoration-color:var(--v);text-decoration-thickness:.13em;text-underline-offset:.09em;text-decoration-skip-ink:none}
+.lede{font-size:clamp(17px,1.4vw,20px);color:var(--muted);max-width:44ch}
+.works{font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;border-top:1px solid var(--rule);padding-top:18px}
+.works b{color:var(--ink);font-weight:600}
+.hero-card{background:var(--band);color:var(--band-ink);border-radius:28px;padding:clamp(22px,2.6vw,34px) clamp(22px,2.6vw,34px) 0;display:grid;gap:clamp(22px,2.4vw,30px);overflow:hidden;box-shadow:0 24px 60px -30px rgba(37,39,43,.55)}
+.quick{display:grid;gap:14px}
+.nw{white-space:nowrap}
+.quick .qt{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;color:var(--band-muted)}
+.quick .qt b{color:var(--v);font-weight:600}
+.quick .qq{font:800 clamp(24px,2.3vw,30px)/1.08 var(--head)}
 .answers{display:flex;flex-wrap:wrap;gap:8px}
-.ans{display:inline-flex;align-items:center;min-height:46px;padding:9px 18px;border-radius:999px;border:1.5px solid var(--ink);font-weight:600;font-size:15px;text-decoration:none;transition:background .15s,color .15s}
-.ans:hover{background:var(--ink);color:var(--bg)}
-.platforms{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
-.platforms span{font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--soft)}
-.ladder{margin:0;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding-top:clamp(20px,4vw,48px)}
-.ladder figcaption{font-size:15px;color:var(--muted);padding-right:var(--gr);max-width:52ch}
-.ladder ol{list-style:none;padding:0;margin:0;display:flex;align-items:flex-end;gap:5px;height:min(560px,64vh);min-height:360px}
+.ans{display:inline-flex;align-items:center;min-height:46px;padding:9px 20px;border-radius:999px;border:1.5px solid var(--band-rule);color:var(--band-ink);font-weight:600;font-size:15px;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.ans:hover,.ans:focus-visible{background:var(--v);border-color:var(--v);color:var(--onv)}
+.ladder{container-type:inline-size;margin:0;display:grid;gap:12px;border-top:1px solid var(--band-rule);padding-top:clamp(18px,2vw,24px)}
+.ladder figcaption{font-size:14px;font-weight:600;color:var(--band-muted)}
+.ladder ol{list-style:none;padding:0;margin:0;display:flex;align-items:flex-end;gap:6px;height:clamp(220px,22vw,270px)}
 .ladder li{flex:1 1 0;height:var(--h);display:flex}
-.ladder a{flex:1;display:flex;flex-direction:column;gap:6px;padding:16px 12px;background:var(--v);color:#111;text-decoration:none;transition:transform .2s ease}
-.ladder a:hover,.ladder a:focus-visible{transform:translateY(-10px)}
-.ladder b{font:800 clamp(18px,1.7vw,26px)/1 var(--head)}
-.ladder small{font-size:14px;line-height:1.3}
-.ladder .go{margin-top:auto;font-size:14px;font-weight:600;opacity:0;transition:opacity .2s}
+.ladder a{flex:1;display:flex;flex-direction:column;gap:5px;padding:14px 10px;background:var(--v);color:var(--onv);text-decoration:none;border-radius:10px 10px 0 0;transition:transform .2s ease,background .2s}
+.ladder li:nth-child(odd) a{background:#ff5e33}
+.ladder a:hover,.ladder a:focus-visible{transform:translateY(-8px);background:#fff;outline-offset:-3px}
+.ladder b{font:800 clamp(16px,1.3vw,19px)/1 var(--head)}
+.ladder small{font-size:13px;line-height:1.3}
+.ladder .go{margin-top:auto;font-size:13px;font-weight:600;opacity:0;transition:opacity .2s}
 .ladder a:hover .go,.ladder a:focus-visible .go{opacity:1}
-@media (max-width:860px){
-  .hero{grid-template-columns:minmax(0,1fr);min-height:0;padding-right:var(--gr)}
-  .hero-text{padding-block:26px 48px;padding-right:0;gap:16px}
-  .ladder{order:-1;margin-left:calc(-1*var(--g));margin-right:calc(-1*var(--gr));padding-top:0;gap:10px}
-  .ladder figcaption{order:2;padding-left:var(--g);font-size:14px}
-  .ladder ol{height:190px;min-height:0;gap:3px}
-  .ladder a{padding:10px 5px}.ladder b{font-size:15px}.ladder small,.ladder .go{display:none}
-  .hero h1{font-size:clamp(40px,11vw,56px)}
+@media (prefers-reduced-motion:no-preference){.ladder li{animation:rise .75s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 90ms + 150ms)}}
+@keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(-20px 0 0 0)}}
+@container (max-width:500px){
+  .ladder small,.ladder .go{display:none}
+  .ladder b{font-size:15px}.ladder a{padding:12px 7px}
+}
+@container (max-width:400px){
+  .ladder{padding-bottom:20px}
+  .ladder ol{flex-direction:column;align-items:stretch;height:auto;gap:5px}
+  .ladder li{height:auto;width:var(--h)}
+  .ladder a{flex-direction:row;align-items:center;min-height:44px;padding:8px 14px;border-radius:0 10px 10px 0}
+  .ladder a:hover,.ladder a:focus-visible{transform:translateX(6px)}
+  .ladder b{font-size:16px}
+}
+@media (max-width:1080px){
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:900px){
+  .hero{padding-top:28px}
+  .hero-text{gap:16px}
+  .hero h1{font-size:clamp(42px,11vw,60px)}
+}
+@media (max-width:560px){
+  .hero-card{border-radius:22px;padding:20px 16px 0}
+  .quick .qt span{display:none}
 }
 </style>
 <section class="hero" aria-labelledby="h1">
-  <div class="hero-text">
-    <p class="tag">Education technology, automation and AI</p>
-    <h1 id="h1">Give education its time back.</h1>
-    <p class="lede">Nurseries, schools, trusts and colleges lose hours every week to re-keying, chasing and systems that don't talk to each other. I find those gaps and close them, starting with the tools you already pay for.</p>
-    <div class="quick" aria-labelledby="quickQ">
-      <div class="qt"><span>Find your gap: 12 questions, 2 minutes</span><b>1 of 12</b></div>
-      <p class="qq" id="quickQ">Does every staff account use multi-factor sign-in?</p>
-      <div class="answers"><a class="ans" href="check.html#mfa-yes">Yes</a><a class="ans" href="check.html#mfa-partly">Partly</a><a class="ans" href="check.html#mfa-no">No or not sure</a></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tag">Education technology, automation and AI</p>
+      <h1 id="h1">Give education its <span class="hl">time back.</span></h1>
+      <p class="lede">Nurseries, schools, trusts and colleges lose hours every week to re-keying, chasing and systems that don't talk to each other. I find those gaps and close them, starting with the tools you already pay for.</p>
+      <div class="ctas"><a class="btn v" href="gaps.html">Explore the nine gaps</a><a class="btn" href="services.html">How I help</a></div>
+      <p class="works" aria-label="Platforms I work with"><b>Works with</b><span>Microsoft 365</span><span>Google Workspace for Education</span><span>Power Platform</span><span>Azure</span><span>AI agents</span></p>
     </div>
-    <p class="platforms" aria-label="Platforms I work with"><span>Microsoft 365</span><span>Google Workspace for Education</span><span>Power Platform</span><span>Azure</span><span>AI agents</span></p>
+    <div class="hero-card">
+      <div class="quick" aria-labelledby="quickQ">
+        <div class="qt"><span>Find your gap in 2 minutes</span><b>Question 1 of 12</b></div>
+        <p class="qq" id="quickQ">Does every staff account use <span class="nw">multi-factor</span> <span class="nw">sign-in?</span></p>
+        <div class="answers"><a class="ans" href="check.html#mfa-yes">Yes</a><a class="ans" href="check.html#mfa-partly">Partly</a><a class="ans" href="check.html#mfa-no">No or not sure</a></div>
+      </div>
+      <figure class="ladder" aria-labelledby="ladderCap">
+        <figcaption id="ladderCap">Or start from your setting: every step has its own gaps</figcaption>
+        <ol>
+          <li style="--h:44%;--i:0"><a href="gaps.html#early"><b>Early years</b><small>Funded-hours admin</small><span class="go">See the gaps &rarr;</span></a></li>
+          <li style="--h:58%;--i:1"><a href="gaps.html#primary"><b>Primary</b><small>Cyber basics, small teams</small><span class="go">See the gaps &rarr;</span></a></li>
+          <li style="--h:72%;--i:2"><a href="gaps.html#secondary"><b>Secondary</b><small>Data, attendance and SEND</small><span class="go">See the gaps &rarr;</span></a></li>
+          <li style="--h:86%;--i:3"><a href="gaps.html#fe"><b>College</b><small>The 2030 standards</small><span class="go">See the gaps &rarr;</span></a></li>
+          <li style="--h:100%;--i:4"><a href="gaps.html#he"><b>University</b><small>Costs and handovers</small><span class="go">See the gaps &rarr;</span></a></li>
+        </ol>
+      </figure>
+    </div>
   </div>
-  <figure class="ladder" aria-labelledby="ladderCap">
-    <figcaption id="ladderCap">From a first nursery place to graduation, every step has its own gaps. Choose a step to see them.</figcaption>
-    <ol>
-      <li style="--h:40%"><a href="gaps.html#early"><b>Early years</b><small>Funded-hours admin</small><span class="go">See the gaps</span></a></li>
-      <li style="--h:55%"><a href="gaps.html#primary"><b>Primary</b><small>Cyber basics, small teams</small><span class="go">See the gaps</span></a></li>
-      <li style="--h:70%"><a href="gaps.html#secondary"><b>Secondary</b><small>Data, attendance and SEND</small><span class="go">See the gaps</span></a></li>
-      <li style="--h:85%"><a href="gaps.html#fe"><b>College</b><small>The 2030 standards</small><span class="go">See the gaps</span></a></li>
-      <li style="--h:100%"><a href="gaps.html#he"><b>University</b><small>Costs and handovers</small><span class="go">See the gaps</span></a></li>
-    </ol>
-  </figure>
 </section>
 
 <style>
@@ -111,7 +141,7 @@
 <style>
 .countdown{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:24px}
 .countdown span{padding:6px 14px;border-radius:999px;font-weight:600;font-size:15px;border:1.5px solid var(--ink)}
-.countdown span.now{background:var(--v);border-color:var(--v);color:#111}
+.countdown span.now{background:var(--v);border-color:var(--v);color:var(--onv)}
 .road{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
 .stop{width:100%;height:100%;min-height:104px;display:flex;flex-direction:column;justify-content:center;gap:4px;text-align:left;border:0;cursor:pointer;background:var(--soft);color:var(--ink);padding:16px 34px 16px 30px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%,22px 50%);transition:background .2s,transform .2s}
 .road li:first-child .stop{clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%);padding-left:20px}
@@ -119,7 +149,7 @@
 .stop b{font:800 28px/1 var(--head)}
 .stop span{font-size:14px;font-weight:600}
 .stop[aria-selected=true]{background:var(--ink);color:var(--bg)}
-.stop.due{background:var(--v);color:#111}.stop.due[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.stop.due{background:var(--v);color:var(--onv)}.stop.due[aria-selected=true]{background:var(--ink);color:var(--bg)}
 .rpanel{border:1.5px solid var(--ink);border-radius:20px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 40px}
 .rpanel h3{font-size:clamp(28px,3vw,40px)}
 .rpanel .why{color:var(--muted);margin-top:10px}
@@ -145,9 +175,9 @@
 <style>
 .offers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
 .o{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:18px;background:var(--soft);text-decoration:none;transition:transform .2s,background .2s}
-.o:hover{transform:translateY(-3px);background:var(--v);color:#111}
+.o:hover{transform:translateY(-3px);background:var(--v);color:var(--onv)}
 .o h3{font-size:22px}
-.o p{font-size:15px;color:var(--muted)}.o:hover p{color:#111}
+.o p{font-size:15px;color:var(--muted)}.o:hover p{color:var(--onv)}
 .o span{margin-top:auto;font-size:14px;font-weight:600}
 @media (max-width:1100px){.offers{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.offers{grid-template-columns:minmax(0,1fr)}}
