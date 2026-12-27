@@ -17,7 +17,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#2c2f34">
-<link rel="stylesheet" href="site.css?v=2">
+<link rel="stylesheet" href="site.css?v=3">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://farhansiddique.com/#website","url":"https://farhansiddique.com/","name":"Farhan Siddique","inLanguage":"en-GB","publisher":{"@id":"https://farhansiddique.com/#person"}},{"@type":"Person","@id":"https://farhansiddique.com/#person","name":"Farhan Siddique","url":"https://farhansiddique.com/","description":"Education technology entrepreneur helping nurseries, schools, trusts and colleges with cyber security, the DfE digital standards, licence value, admin automation and AI governance.","address":{"@type":"PostalAddress","addressRegion":"Greater Manchester","addressCountry":"GB"},"sameAs":["https://uk.linkedin.com/in/farhansiddique-"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Teesside University"},{"@type":"CollegeOrUniversity","name":"Mirpur University of Science and Technology"}],"knowsAbout":["Education technology","Cyber security in schools","DfE digital and technology standards","Microsoft 365 for education","Google Workspace for Education","Power Platform","Process automation","AI governance in schools"]}]}</script>
 </head>
 <body>
@@ -38,19 +38,26 @@
 .hero h1{font-size:clamp(48px,6vw,84px);line-height:.98}
 .hl{white-space:nowrap;text-decoration:underline;text-decoration-color:var(--v);text-decoration-thickness:.13em;text-underline-offset:.09em;text-decoration-skip-ink:none}
 .lede{font-size:clamp(17px,1.4vw,20px);color:var(--muted);max-width:44ch}
-.works{font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;border-top:1px solid var(--rule);padding-top:18px}
-.works b{color:var(--ink);font-weight:600}
-.hero-card{background:var(--band);color:var(--band-ink);border-radius:28px;padding:clamp(22px,2.6vw,34px) clamp(22px,2.6vw,34px) 0;display:grid;gap:clamp(22px,2.4vw,30px);overflow:hidden;box-shadow:0 24px 60px -30px rgba(37,39,43,.55)}
+.works{font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;border-top:1px solid var(--rule);padding-top:18px}
+.works b{color:var(--ink);font:600 12px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.works span{display:inline-flex;align-items:center;gap:7px}
+.works span::before{content:"";width:6px;height:6px;border-radius:50%;border:1.5px solid var(--v);flex:none}
+.hero-card{background:var(--band);color:var(--band-ink);border-radius:28px;padding:clamp(22px,2.6vw,34px) clamp(22px,2.6vw,34px) 0;display:grid;gap:clamp(22px,2.4vw,30px);overflow:hidden;box-shadow:0 24px 60px -30px rgba(37,39,43,.55);background-image:radial-gradient(rgba(244,242,239,.09) 1px,transparent 1.3px);background-size:18px 18px;background-position:9px 9px}
 .quick{display:grid;gap:14px}
 .nw{white-space:nowrap}
-.quick .qt{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;color:var(--band-muted)}
+.quick .qt{display:flex;justify-content:space-between;gap:12px;font:600 12px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--band-muted)}
 .quick .qt b{color:var(--v);font-weight:600}
 .quick .qq{font:800 clamp(24px,2.3vw,30px)/1.08 var(--head)}
 .answers{display:flex;flex-wrap:wrap;gap:8px}
 .ans{display:inline-flex;align-items:center;min-height:46px;padding:9px 20px;border-radius:999px;border:1.5px solid var(--band-rule);color:var(--band-ink);font-weight:600;font-size:15px;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
 .ans:hover,.ans:focus-visible{background:var(--v);border-color:var(--v);color:var(--onv)}
-.ladder{container-type:inline-size;margin:0;display:grid;gap:12px;border-top:1px solid var(--band-rule);padding-top:clamp(18px,2vw,24px)}
+.ladder{container-type:inline-size;position:relative;margin:0;display:grid;gap:12px;border-top:1px solid var(--band-rule);padding-top:clamp(18px,2vw,24px)}
 .ladder figcaption{font-size:14px;font-weight:600;color:var(--band-muted)}
+.trace{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.trace path{fill:none;stroke:var(--band-muted);stroke-width:1.5;stroke-dasharray:4 6;opacity:.7}
+.trace circle{fill:var(--band);stroke:var(--v);stroke-width:2}
+@media (prefers-reduced-motion:no-preference){.trace path{animation:flow 1.6s linear infinite}.trace circle{animation:pop .4s cubic-bezier(.2,.8,.2,1.4) both;animation-delay:calc(var(--i) * 90ms + 700ms);transform-box:fill-box;transform-origin:center}}
+@keyframes flow{to{stroke-dashoffset:-20}}@keyframes pop{from{transform:scale(0)}}
 .ladder ol{list-style:none;padding:0;margin:0;display:flex;align-items:flex-end;gap:6px;height:clamp(220px,22vw,270px)}
 .ladder li{flex:1 1 0;height:var(--h);display:flex}
 .ladder a{flex:1;display:flex;flex-direction:column;gap:5px;padding:14px 10px;background:var(--v);color:var(--onv);text-decoration:none;border-radius:10px 10px 0 0;transition:transform .2s ease,background .2s}
@@ -69,10 +76,11 @@
 @container (max-width:400px){
   .ladder{padding-bottom:20px}
   .ladder ol{flex-direction:column;align-items:stretch;height:auto;gap:5px}
-  .ladder li{height:auto;width:var(--h)}
+  .ladder li{height:auto;width:calc(var(--h) + 8%)}
   .ladder a{flex-direction:row;align-items:center;min-height:44px;padding:8px 14px;border-radius:0 10px 10px 0}
   .ladder a:hover,.ladder a:focus-visible{transform:translateX(6px)}
   .ladder b{font-size:16px}
+  .trace{display:none}
 }
 @media (max-width:1080px){
   .hero-grid{grid-template-columns:minmax(0,1fr)}
@@ -87,7 +95,7 @@
   .quick .qt span{display:none}
 }
 </style>
-<section class="hero" aria-labelledby="h1">
+<section class="hero grid-bg" aria-labelledby="h1">
   <div class="wrap hero-grid">
     <div class="hero-text">
       <p class="tag">Education technology, automation and AI</p>
@@ -105,11 +113,11 @@
       <figure class="ladder" aria-labelledby="ladderCap">
         <figcaption id="ladderCap">Or start from your setting: every step has its own gaps</figcaption>
         <ol>
-          <li style="--h:44%;--i:0"><a href="gaps.html#early"><b>Early years</b><small>Funded-hours admin</small><span class="go">See the gaps &rarr;</span></a></li>
-          <li style="--h:58%;--i:1"><a href="gaps.html#primary"><b>Primary</b><small>Cyber basics, small teams</small><span class="go">See the gaps &rarr;</span></a></li>
-          <li style="--h:72%;--i:2"><a href="gaps.html#secondary"><b>Secondary</b><small>Data, attendance and SEND</small><span class="go">See the gaps &rarr;</span></a></li>
-          <li style="--h:86%;--i:3"><a href="gaps.html#fe"><b>College</b><small>The 2030 standards</small><span class="go">See the gaps &rarr;</span></a></li>
-          <li style="--h:100%;--i:4"><a href="gaps.html#he"><b>University</b><small>Costs and handovers</small><span class="go">See the gaps &rarr;</span></a></li>
+          <li style="--h:40%;--i:0"><a href="gaps.html#early"><b>Early years</b><small>Funded-hours admin</small><span class="go">See the gaps &rarr;</span></a></li>
+          <li style="--h:53%;--i:1"><a href="gaps.html#primary"><b>Primary</b><small>Cyber basics, small teams</small><span class="go">See the gaps &rarr;</span></a></li>
+          <li style="--h:66%;--i:2"><a href="gaps.html#secondary"><b>Secondary</b><small>Data, attendance and SEND</small><span class="go">See the gaps &rarr;</span></a></li>
+          <li style="--h:79%;--i:3"><a href="gaps.html#fe"><b>College</b><small>The 2030 standards</small><span class="go">See the gaps &rarr;</span></a></li>
+          <li style="--h:92%;--i:4"><a href="gaps.html#he"><b>University</b><small>Costs and handovers</small><span class="go">See the gaps &rarr;</span></a></li>
         </ol>
       </figure>
     </div>
@@ -118,12 +126,12 @@
 
 <style>
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.stat{display:flex;flex-direction:column;gap:12px;padding:26px;border:1px solid var(--band-rule);border-radius:20px;text-decoration:none;color:var(--band-ink);transition:border-color .2s,transform .2s}
+.stat{display:flex;flex-direction:column;gap:12px;padding:26px;border:1px solid var(--band-rule);border-radius:20px;background:var(--band);text-decoration:none;color:var(--band-ink);transition:border-color .2s,transform .2s}
 .stat:hover{border-color:var(--v);transform:translateY(-3px)}
 .stat b{font:800 clamp(64px,7vw,104px)/.9 var(--head);color:var(--v)}
 .stat span{font-size:17px}
 .stat em{font-style:normal;margin-top:auto;font-size:15px;font-weight:600}
-.stat small{font-size:13px;color:var(--band-muted)}
+.stat small{font:500 12px/1.3 var(--mono);letter-spacing:.04em;color:var(--band-muted)}
 @media (max-width:860px){.three{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band dark" id="numbers" aria-labelledby="n-h">
@@ -140,7 +148,7 @@
 
 <style>
 .countdown{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:24px}
-.countdown span{padding:6px 14px;border-radius:999px;font-weight:600;font-size:15px;border:1.5px solid var(--ink)}
+.countdown span{padding:7px 14px;border-radius:999px;font:600 13px/1.2 var(--mono);letter-spacing:.03em;border:1.5px solid var(--ink)}
 .countdown span.now{background:var(--v);border-color:var(--v);color:var(--onv)}
 .road{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
 .stop{width:100%;height:100%;min-height:104px;display:flex;flex-direction:column;justify-content:center;gap:4px;text-align:left;border:0;cursor:pointer;background:var(--soft);color:var(--ink);padding:16px 34px 16px 30px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%,22px 50%);transition:background .2s,transform .2s}
@@ -173,24 +181,28 @@
 </section>
 
 <style>
-.offers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.offers{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;padding-top:30px}
+.offers::before{content:"";position:absolute;left:26px;right:26px;top:9px;border-top:2px dashed var(--rule)}
+.o{position:relative}
+.o::before{content:"";position:absolute;top:-26px;left:22px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--v)}
+.o .idx{font:600 12px/1 var(--mono);letter-spacing:.06em;color:var(--vt)}.o:hover .idx{color:var(--onv)}
 .o{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:18px;background:var(--soft);text-decoration:none;transition:transform .2s,background .2s}
 .o:hover{transform:translateY(-3px);background:var(--v);color:var(--onv)}
 .o h3{font-size:22px}
 .o p{font-size:15px;color:var(--muted)}.o:hover p{color:var(--onv)}
-.o span{margin-top:auto;font-size:14px;font-weight:600}
-@media (max-width:1100px){.offers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.o span:last-child{margin-top:auto;font-size:14px;font-weight:600}
+@media (max-width:1100px){.offers{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:0}.offers::before,.o::before{display:none}}
 @media (max-width:560px){.offers{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band line" id="help" aria-labelledby="help-h">
   <div class="wrap">
     <div class="head"><h2 id="help-h">Five ways I help</h2><p>Each one starts small, with a fixed scope and a clear result.</p></div>
     <div class="offers">
-      <a class="o" href="services.html#security-standards"><h3>Security and standards check</h3><p>Where you stand on the six DfE standards, and what to fix first.</p><span>Find out more</span></a>
-      <a class="o" href="services.html#licences"><h3>Get more from your licences</h3><p>Switch on what Microsoft or Google already include, AI tools too.</p><span>Find out more</span></a>
-      <a class="o" href="services.html#automation"><h3>Admin automation and reports</h3><p>Paper and spreadsheets turned into flows and live reports.</p><span>Find out more</span></a>
-      <a class="o" href="services.html#ai-policy"><h3>AI policy and safe use</h3><p>A policy staff can follow, and the right tools set up safely.</p><span>Find out more</span></a>
-      <a class="o" href="services.html#trusts"><h3>Trust integration</h3><p>New schools brought onto one platform without a lost week.</p><span>Find out more</span></a>
+      <a class="o" href="services.html#security-standards"><span class="idx">01 / 05</span><h3>Security and standards check</h3><p>Where you stand on the six DfE standards, and what to fix first.</p><span>Find out more</span></a>
+      <a class="o" href="services.html#licences"><span class="idx">02 / 05</span><h3>Get more from your licences</h3><p>Switch on what Microsoft or Google already include, AI tools too.</p><span>Find out more</span></a>
+      <a class="o" href="services.html#automation"><span class="idx">03 / 05</span><h3>Admin automation and reports</h3><p>Paper and spreadsheets turned into flows and live reports.</p><span>Find out more</span></a>
+      <a class="o" href="services.html#ai-policy"><span class="idx">04 / 05</span><h3>AI policy and safe use</h3><p>A policy staff can follow, and the right tools set up safely.</p><span>Find out more</span></a>
+      <a class="o" href="services.html#trusts"><span class="idx">05 / 05</span><h3>Trust integration</h3><p>New schools brought onto one platform without a lost week.</p><span>Find out more</span></a>
     </div>
   </div>
 </section>
@@ -205,7 +217,7 @@
 </footer>
 <a class="btn v float off" id="float" href="check.html">Take the 2-minute check</a>
 <p class="live" id="live" aria-live="polite"></p>
-<script src="site.js?v=2"></script>
+<script src="site.js?v=3"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -213,6 +225,26 @@ const $ = id => document.getElementById(id);
 const nums = [...document.querySelectorAll('.stat b')];
 const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { nums.forEach(n => window.fsCount(n, n.dataset.n, true)); io.disconnect(); } }, {threshold:0.4});
 io.observe($('numbers'));
+
+/* journey line across the step tops */
+{
+  const fig = document.querySelector('.ladder'), ol = fig && fig.querySelector('ol');
+  if (ol) {
+    const NS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('class', 'trace'); svg.setAttribute('aria-hidden', 'true'); svg.setAttribute('focusable', 'false');
+    fig.appendChild(svg);
+    const draw = () => {
+      const f = fig.getBoundingClientRect();
+      if (getComputedStyle(ol).flexDirection === 'column' || !f.width) { svg.innerHTML = ''; return; }
+      const pts = [...ol.children].map(li => { const r = li.getBoundingClientRect(); return [Math.round(r.left - f.left + 18), Math.round(r.top - f.top - 13)]; });
+      svg.setAttribute('viewBox', `0 0 ${Math.round(f.width)} ${Math.round(f.height)}`);
+      svg.innerHTML = `<path d="M${pts.map(p => p.join(' ')).join(' L')}"/>` + pts.map((p, i) => `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" style="--i:${i}"/>`).join('');
+    };
+    draw();
+    if ('ResizeObserver' in window) new ResizeObserver(draw).observe(fig); else addEventListener('resize', draw);
+    document.fonts && document.fonts.ready.then(draw);
+  }
+}
 
 /* road to 2030 */
 const years = []; const now = new Date(); const startYear = now.getMonth() >= 8 ? now.getFullYear() + 1 : now.getFullYear();
